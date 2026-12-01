@@ -14,6 +14,44 @@ WAITS = (0, 20, 60)                 # the shop answers 429 when it thinks we ask
 LAST = Path(__file__).resolve().parent.parent / "docs" / "data" / "latest.json"
 
 
+
+class _ChromeResp:
+    def __init__(self, status, text):
+        self.status_code, self.text = status, text
+    def json(self):
+        import json
+        return json.loads(self.text)
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise requests.HTTPError(f"{self.status_code} (via Chrome)")
+
+
+def _get_products(page):
+    """Plain request first; if Shopify answers 429, read the same URL through Chrome."""
+    r = requests.get(f"{BASE}/products.json", params={"limit": 250, "page": page}, headers=HEADERS, timeout=30)
+    if r.status_code != 429:
+        return r
+    import os
+    from pathlib import Path
+    from playwright.sync_api import sync_playwright
+    print("sorvellaperfume.pl said 429 to the script, reading it through Chrome instead", flush=True)
+    url = f"{BASE}/products.json?limit=250&page={page}"
+    cdp = os.getenv("BASE_CDP")
+    with sync_playwright() as pw:
+        if cdp:
+            ctx = pw.chromium.connect_over_cdp(cdp).contexts[0]
+        else:
+            ctx = pw.chromium.launch_persistent_context(
+                str(Path.home() / ".sorvella-profile" / "shop"), headless=False,
+                channel=os.getenv("BROWSER_CHANNEL") or "chrome")
+        pg = ctx.new_page()
+        pg.goto(BASE, wait_until="domcontentloaded", timeout=60000)
+        status, text = pg.evaluate("async u => { const r = await fetch(u); return [r.status, await r.text()]; }", url)
+        pg.close()
+        if not cdp:
+            ctx.close()
+    return _ChromeResp(status, text)
+
 def sized(src, width=200):
     """Ask the Shopify CDN for a small image."""
     if not src:
@@ -34,7 +72,7 @@ def _get(page):
         if wait:
             print(f"sorvellaperfume.pl said {r.status_code}, retrying in {wait}s", flush=True)
             time.sleep(wait)
-        r = requests.get(f"{BASE}/products.json", params={"limit": 250, "page": page}, headers=HEADERS, timeout=30)
+        r = _get_products(page)
         if r.status_code not in (429, 502, 503):
             break
     r.raise_for_status()

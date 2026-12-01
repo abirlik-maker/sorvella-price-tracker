@@ -71,7 +71,7 @@ class BrowserChannel(Channel):
             opts["user_agent"] = UA      # never fake the identity of a real Chrome
         self._pw = sync_playwright().start()
         if profile:
-            self._ctx = self._pw.chromium.launch_persistent_context(str(Path(profile) / self.id), **opts)
+            self._ctx = self._pw.chromium.launch_persistent_context(str(Path(profile) / self.id), **opts, chromium_sandbox=True)
         else:
             self._browser = self._pw.chromium.launch(
                 **{k: v for k, v in opts.items() if k in ("headless", "channel", "args", "ignore_default_args")})
