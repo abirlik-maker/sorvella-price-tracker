@@ -225,10 +225,19 @@ class CatalogChannel(BrowserChannel):
                 still = still + 1 if len(found) == before else 0
                 if still >= 2:
                     break
+        self._shrunk = None
         try:
             out_dir = Path(os.getenv("CATALOG_DUMP_DIR") or Path(__file__).resolve().parent.parent / "docs" / "data")
             out_dir.mkdir(parents=True, exist_ok=True)
-            (out_dir / f"catalog_{self.id}.json").write_text(json.dumps(list(found.values()), ensure_ascii=False, indent=1))
+            dump = out_dir / f"catalog_{self.id}.json"
+            before = len(json.loads(dump.read_text(encoding="utf-8"))) if dump.exists() else 0
+            if before >= 10 and len(found) < before / 2:
+                # the shop did not suddenly drop half of Sorvella: the page was only partly read.
+                # Keep the old catalog file so next week is compared with a full read.
+                self._shrunk = (len(found), before)
+                print(f"[{self.id}] WARNING: only {len(found)} products read, last full read had {before}", flush=True)
+            else:
+                dump.write_text(json.dumps(list(found.values()), ensure_ascii=False, indent=1))
         except Exception:
             pass
         total = self._declared_total()
@@ -245,16 +254,22 @@ class CatalogChannel(BrowserChannel):
 
 
 def browser_channels():
-    return [
-        BrowserChannel("allegro", "Allegro", "https://allegro.pl/listing?string={q}"),
+    """Ceneo, Hebe and Rossmann are read in a browser. Allegro prices come from Base.com
+    (python -m scraper.base), because allegro.pl blocks our IP when it is searched in a browser.
+    ALLEGRO_SCRAPE=1 turns the old Allegro browser search back on."""
+    chans = [
         CatalogChannel("ceneo", "Ceneo", "https://www.ceneo.pl/;szukaj-{q}"),
-        CatalogChannel("hebe", "Hebe", "https://www.hebe.pl/search?q={q}&lang=pl_PL"),
+        # sz=200: ask for all results on one page (Hebe started showing only the first page)
+        CatalogChannel("hebe", "Hebe", "https://www.hebe.pl/search?q={q}&lang=pl_PL&sz=200"),
         CatalogChannel("rossmann", "Rossmann", "https://www.rossmann.pl/szukaj?Search={q}",
                        page_url="https://www.rossmann.pl/szukaj?Page={page}&Search={q}"),
-        # our own Allegro shop (seller "sorvella"): used to tell our listings apart from competitors
-        CatalogChannel("own_allegro", "Our Allegro shop", "https://allegro.pl/uzytkownik/sorvella",
-                       page_url="https://allegro.pl/uzytkownik/sorvella?p={page}"),
     ]
+    if os.getenv("ALLEGRO_SCRAPE") == "1":
+        chans.insert(0, BrowserChannel("allegro", "Allegro", "https://allegro.pl/listing?string={q}"))
+        # our own Allegro shop (seller "sorvella"): used to tell our listings apart from competitors
+        chans.append(CatalogChannel("own_allegro", "Our Allegro shop", "https://allegro.pl/uzytkownik/sorvella",
+                                    page_url="https://allegro.pl/uzytkownik/sorvella?p={page}"))
+    return chans
 
 
 def main():
