@@ -168,9 +168,21 @@ def main():
     for p in products:
         p["offers"] = []
 
-    # one channel at a time by default: channels running side by side closed each other's browser
-    with ThreadPoolExecutor(max_workers=len(channels) if os.getenv("PARALLEL") == "1" else 1) as ex:
-        results = list(ex.map(lambda c: scrape_channel(c, products, ignore_urls), channels))
+    if os.getenv("PARALLEL") == "1":
+        with ThreadPoolExecutor(max_workers=len(channels)) as ex:
+            results = list(ex.map(lambda c: scrape_channel(c, products, ignore_urls), channels))
+    else:
+        # one channel at a time (side by side they closed each other's browser), each in a new
+        # thread: Playwright cannot be started twice in the same thread
+        def one(c):
+            r = scrape_channel(c, products, ignore_urls)
+            if getattr(c, "_cdp", False):    # a tab in your own Chrome: close it when the channel is done
+                c.close()
+            return r
+        results = []
+        for c in channels:
+            with ThreadPoolExecutor(max_workers=1) as ex:
+                results.append(ex.submit(one, c).result())
 
     status = {}
     for cid, st, offers in results:

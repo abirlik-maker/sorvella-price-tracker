@@ -70,6 +70,17 @@ class BrowserChannel(Channel):
         if not channel:
             opts["user_agent"] = UA      # never fake the identity of a real Chrome
         self._pw = sync_playwright().start()
+        cdp = os.getenv("BROWSER_CDP", os.getenv("BASE_CDP", ""))
+        if cdp and self.id != "allegro":
+            # Use the normal Chrome you opened yourself (the Base window, port 9222). A Chrome
+            # started by Playwright is recognised as automated and Cloudflare (Ceneo) keeps
+            # asking "Potwierdź, że jesteś człowiekiem" even after you tick it.
+            self._cdp = True
+            self._browser = self._pw.chromium.connect_over_cdp(cdp)
+            self._ctx = self._browser.contexts[0] if self._browser.contexts else self._browser.new_context()
+            self._page = self._ctx.new_page()
+            return
+        self._cdp = False
         if profile:
             self._ctx = self._pw.chromium.launch_persistent_context(str(Path(profile) / self.id), **opts, chromium_sandbox=True)
         else:
@@ -83,6 +94,16 @@ class BrowserChannel(Channel):
         self._page = self._ctx.pages[0] if self._ctx.pages else self._ctx.new_page()
 
     def close(self):
+        if getattr(self, "_cdp", False):     # your own Chrome: close only our tab, never the window
+            try:
+                if self._page:
+                    self._page.close()
+                if self._pw:
+                    self._pw.stop()
+            except Exception:
+                pass
+            self._pw = self._browser = self._ctx = self._page = None
+            return
         try:
             if self._ctx:
                 self._ctx.close()
