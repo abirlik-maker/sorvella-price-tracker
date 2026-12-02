@@ -135,19 +135,24 @@
   "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-S-612-woda-perfumowana-dla-mezczyzn-50-ml,2091721,13259"
  },
  {
+  "title": "Sorvella S-526 woda perfumowana dla mężczyzn 50 ml",
+  "price": 119.99,
+  "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-S-526-woda-perfumowana-dla-mezczyzn-50-ml,2091719,13259"
+ },
+ {
   "title": "Sorvella Marcy woda perfumowana unisex 50 ml",
   "price": 84.99,
   "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-Marcy-woda-perfumowana-unisex-50-ml,2100048,13279"
  },
  {
-  "title": "Sorvella Moments x Justyna Steczkowska patyczki zapachowe, Róża & Oud 120 ml",
-  "price": 26.99,
-  "url": "https://www.rossmann.pl/Produkt/Patyczki-zapachowe/Sorvella-Moments-x-Justyna-Steczkowska-patyczki-zapachowe-Roza-Oud-120-ml,2147216,19167"
- },
- {
   "title": "Sorvella Signature Amber & Saffron perfumy unisex 100 ml",
   "price": 249.99,
   "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Sorvella-Signature-Amber-Saffron-perfumy-unisex-100-ml,2091689,19815"
+ },
+ {
+  "title": "Sorvella Moments x Justyna Steczkowska patyczki zapachowe, Róża & Oud 120 ml",
+  "price": 26.99,
+  "url": "https://www.rossmann.pl/Produkt/Patyczki-zapachowe/Sorvella-Moments-x-Justyna-Steczkowska-patyczki-zapachowe-Roza-Oud-120-ml,2147216,19167"
  },
  {
   "title": "Sorvella BCR woda perfumowana unisex 50 ml",
@@ -160,6 +165,16 @@
   "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Sorvella-Signature-Golden-Notes-perfumy-unisex-100-ml,2091696,19815"
  },
  {
+  "title": "Sorvella Era woda perfumowana unisex 50 ml",
+  "price": 119.99,
+  "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-Era-woda-perfumowana-unisex-50-ml,2091704,13279"
+ },
+ {
+  "title": "Sorvella Signature Cardamom & Saffron perfumy unisex 100 ml",
+  "price": 249.99,
+  "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Sorvella-Signature-Cardamom-Saffron-perfumy-unisex-100-ml,2091690,19815"
+ },
+ {
   "title": "Sorvella CHRY woda perfumowana dla kobiet 50 ml",
   "price": 149.99,
   "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-CHRY-woda-perfumowana-dla-kobiet-50-ml,2091706,13266"
@@ -170,29 +185,14 @@
   "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-MLC2-woda-perfumowana-dla-kobiet-50-ml,2091709,13266"
  },
  {
-  "title": "Sorvella Era woda perfumowana unisex 50 ml",
-  "price": 119.99,
-  "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-Era-woda-perfumowana-unisex-50-ml,2091704,13279"
- },
- {
   "title": "Sorvella V-244 woda perfumowana dla kobiet 50 ml",
   "price": 119.99,
   "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-244-woda-perfumowana-dla-kobiet-50-ml,2091715,13266"
  },
  {
-  "title": "Sorvella Signature Cardamom & Saffron perfumy unisex 100 ml",
+  "title": "Sorvella Signature Vanilla & Oud perfumy unisex 100 ml",
   "price": 249.99,
-  "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Sorvella-Signature-Cardamom-Saffron-perfumy-unisex-100-ml,2091690,19815"
- },
- {
-  "title": "Sorvella V-238 woda perfumowana dla kobiet 50 ml",
-  "price": 119.99,
-  "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-238-woda-perfumowana-dla-kobiet-50-ml,2091716,13266"
- },
- {
-  "title": "Sorvella CRD woda perfumowana dla mężczyzn 50 ml",
-  "price": 119.99,
-  "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-CRD-woda-perfumowana-dla-mezczyzn-50-ml,2091710,13259"
+  "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Sorvella-Signature-Vanilla-Oud-perfumy-unisex-100-ml,2091694,19815"
  },
  {
   "title": "Sorvella Signature Bergamot & Musk perfumy unisex 100 ml",
@@ -200,13 +200,18 @@
   "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Sorvella-Signature-Bergamot-Musk-perfumy-unisex-100-ml,2091692,19815"
  },
  {
+  "title": "Sorvella V-238 woda perfumowana dla kobiet 50 ml",
+  "price": 119.99,
+  "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-238-woda-perfumowana-dla-kobiet-50-ml,2091716,13266"
+ },
+ {
   "title": "Sorvella V-208 woda perfumowana dla kobiet 50 ml",
   "price": 119.99,
   "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-208-woda-perfumowana-dla-kobiet-50-ml,2091714,13266"
  },
  {
-  "title": "Sorvella Signature Vanilla & Oud perfumy unisex 100 ml",
-  "price": 249.99,
-  "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Sorvella-Signature-Vanilla-Oud-perfumy-unisex-100-ml,2091694,19815"
+  "title": "Sorvella CRD woda perfumowana dla mężczyzn 50 ml",
+  "price": 119.99,
+  "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-CRD-woda-perfumowana-dla-mezczyzn-50-ml,2091710,13259"
  }
 ]
