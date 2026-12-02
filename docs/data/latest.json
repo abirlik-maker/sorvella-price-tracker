@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:10:12+00:00",
+ "generated_at": "2026-12-02T10:31:07+00:00",
  "demo": false,
  "channels": [
   {
@@ -11,8 +11,8 @@
   {
    "id": "ceneo",
    "name": "Ceneo",
-   "status": "unreadable",
-   "note": "page rendered almost empty"
+   "status": "error",
+   "note": "TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed"
   },
   {
    "id": "hebe",
@@ -33,9 +33,36 @@
   "note": "page rendered almost empty"
  },
  "base": {
-  "as_of": "2026-12-01T16:06:47+00:00"
+  "as_of": "2026-12-02T10:23:51+00:00"
  },
  "products": [
+  {
+   "id": "cynamon-i-drzewo-sandalowe-zapach-domowy-sorvella-moments-120-ml",
+   "title": "Cynamon & Drzewo Sandałowe- Zapach Domowy Sorvella Moments 120 Ml",
+   "size_ml": 120,
+   "our_price": 39.9,
+   "url": "https://sorvellaperfume.pl/products/cynamon-i-drzewo-sandalowe-zapach-domowy-sorvella-moments-120-ml",
+   "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/Strona_Packshoty_709_15.png?v=1795421942&width=200",
+   "offers": []
+  },
+  {
+   "id": "v22-owocowe-perfumy-damskie-sorvella-50-ml",
+   "title": "V22 - Owocowe Perfumy Damskie Sorvella 50 ml",
+   "size_ml": 50,
+   "our_price": 99.9,
+   "url": "https://sorvellaperfume.pl/products/v22-owocowe-perfumy-damskie-sorvella-50-ml",
+   "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/43_49239829-e910-4587-b2d7-9fd0c4c68e08.png?v=1793965076&width=200",
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "SORVELLA V-22 50ML WODA PERFUMOWANA DLA KOBIET PERFUMY DAMSKIE",
+     "price": 64.99,
+     "url": "https://allegro.pl/produkt/sorvella-v22-50-ml-damskie-owocowo-kwiatowe-c7cee5f5-d51c-4ae2-b7a1-0289176cdf27?offerId=18146179350",
+     "match": 100,
+     "flag": false
+    }
+   ]
+  },
   {
    "id": "tucana-perfumy-damskie-sorvella-galaxy-50-ml",
    "title": "Tucana - Perfumy Damskie Sorvella Galaxy, 50 ML",
@@ -47,7 +74,7 @@
     {
      "channel": "allegro",
      "title": "Sorvella Galaxy Collection Tucana Woda perfumowana dla kobiet, 50 ml",
-     "price": 80.99,
+     "price": 96.01,
      "url": "https://allegro.pl/produkt/tucana-perfumy-damskie-sorvella-galaxy-50-ml-038705ec-edce-49b8-878f-13e1201b83e5?offerId=19055443973",
      "match": 88,
      "flag": true
@@ -106,7 +133,16 @@
    "our_price": 39.9,
    "url": "https://sorvellaperfume.pl/products/day-dreaming-premium-zapach-domowy-premium-200ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/71_61a5a30f-0971-47d6-8a29-53ca26c34e6a.png?v=1789674680&width=200",
-   "offers": []
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Sorvella Day Dreaming zapach domowy w sprayu 250ml",
+     "price": 32,
+     "url": "https://allegro.pl/produkt/sorvella-day-dreaming-zapach-domowy-w-sprayu-250ml-05df5302-5a38-4233-bf6e-d30bb3f21049?offerId=18176952377",
+     "match": 100,
+     "flag": false
+    }
+   ]
   },
   {
    "id": "sorvella-kirke-kirke-50ml",
@@ -240,7 +276,7 @@
       "url": "https://allegro.pl/oferta/18849302687"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 119.9,
@@ -256,6 +292,14 @@
    "url": "https://sorvellaperfume.pl/products/bella-vista-mgielka-do-ciala-sorvella-perfume-100-ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/5_23021081-d580-4ff6-b6b4-f1b630086e2a.png?v=1789047330&width=200",
    "offers": [
+    {
+     "channel": "allegro",
+     "title": "Sorvella Bella Vista mgiełka do ciała i włosów 100 ml",
+     "price": 30,
+     "url": "https://allegro.pl/produkt/sorvella-perfume-bella-vista-mgielka-do-ciala-i-wlosow-100ml-b9ea9590-5d71-4b6e-ad3e-1324c5138693?offerId=18578316874",
+     "match": 100,
+     "flag": false
+    },
     {
      "channel": "rossmann",
      "title": "Sorvella Bella Vista mgiełka do ciała i włosów, dla kobiet 100 ml",
@@ -303,13 +347,13 @@
       "login": "indizio-perfumy",
       "title": "SORVELLA S-727 50ML WODA PERFUMOWANA DLA MĘŻCZYZN PERFUMY MĘSKIE",
       "sold30": "[1-5]",
-      "price": 59.99,
+      "price": 56.99,
       "ship": 10.49,
-      "total": 70.48,
+      "total": 67.48,
       "url": "https://allegro.pl/oferta/18436384764"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -324,7 +368,17 @@
    "our_price": 39.9,
    "url": "https://sorvellaperfume.pl/products/instanbul-premium-zapach-domowy-w-sprayu-200ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/72.png?v=1789674014&width=200",
-   "offers": []
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Home Spray Istanbul Premium Sorvella 250ml",
+     "price": 36.9,
+     "url": "https://allegro.pl/produkt/olejek-zapachowy-sorvella-istanbul-250-ml-3f1416c8-f9b1-4d10-9a89-d27fd22fcb69?offerId=18822245713",
+     "seller": "Super Sprzedawcy",
+     "match": 94,
+     "flag": false
+    }
+   ]
   },
   {
    "id": "marcy-perfumy-unisex-sorvella-mountains-edp-100-ml-54121806332249",
@@ -336,12 +390,10 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Sorvella Perfume Mountain Marcy woda perfumowana spray 100ml",
-     "price": 187.82,
-     "seller": "Teknashop_Ltd_UK",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18908179918",
-     "match": 100,
+     "title": "Sorvella Mountain Collection Marcy Woda perfumowana unisex 100 ml",
+     "price": 26.27,
+     "url": "https://allegro.pl/produkt/sorvella-mountain-collection-marcy-10ml-woda-perfumowana-unisex-4140f5a4-860f-41fb-aacb-57987f6c3fa9?offerId=19055445011",
+     "match": 94,
      "flag": false
     }
    ],
@@ -405,7 +457,7 @@
       "url": "https://allegro.pl/oferta/18995824195"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 179,
@@ -432,10 +484,10 @@
     {
      "channel": "allegro",
      "title": "Woda perfumowana Sorvella 50 ml kwiatowa",
-     "price": 127.69,
-     "seller": "Teknashop_Ltd_UK",
+     "price": 104.99,
+     "seller": "DripStation",
      "source": "base",
-     "url": "https://allegro.pl/oferta/19035932518",
+     "url": "https://allegro.pl/oferta/19178712212",
      "match": 100,
      "flag": false
     }
@@ -445,6 +497,15 @@
     "price": 111,
     "monitoring": true,
     "sellers": [
+     {
+      "login": "DripStation",
+      "title": "Woda perfumowana Sorvella 50 ml kwiatowa",
+      "sold30": "0",
+      "price": 104.99,
+      "ship": 10.49,
+      "total": 115.48,
+      "url": "https://allegro.pl/oferta/19178712212"
+     },
      {
       "login": "Teknashop_Ltd_UK",
       "title": "Woda perfumowana Sorvella 50 ml kwiatowa",
@@ -518,7 +579,7 @@
       "url": "https://allegro.pl/oferta/18995823304"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -544,6 +605,14 @@
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/28_4399c8ad-eb2b-4a96-9999-7706bd414293.png?v=1793953323&width=200",
    "offers": [
     {
+     "channel": "allegro",
+     "title": "Woda perfumowana Sorvella Mountain Vermont 50 ml",
+     "price": 84.99,
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-mountain-vermont-50-ml-2526cac6-4b6d-4a5d-aca9-060cf4adcf8f?offerId=19178704674",
+     "match": 100,
+     "flag": false
+    },
+    {
      "channel": "rossmann",
      "title": "Sorvella Vermont woda perfumowana unisex 50 ml",
      "price": 84.99,
@@ -557,7 +626,7 @@
     "price": 111,
     "monitoring": false,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -641,7 +710,7 @@
     "price": 119.9,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 119.9,
@@ -670,9 +739,7 @@
      "channel": "allegro",
      "title": "PERFUMY UNISEX SORVELLA SIGNATURE PEAR & MUSK 30 ML",
      "price": 109,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19066086813",
+     "url": "https://allegro.pl/produkt/perfumy-unisex-sorvella-signature-pear-musk-parfum-kwiatowe-owocowe-30-ml-07a9228a-54b1-4e2e-b36d-2870ba5d5d63?offerId=19066086813",
      "match": 100,
      "flag": false
     }
@@ -692,7 +759,7 @@
       "url": "https://allegro.pl/oferta/19066086813"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 119.9,
@@ -711,10 +778,10 @@
     {
      "channel": "allegro",
      "title": "PERFUMY UNISEX SORVELLA SIGNATURE TOBACCO & HONEY PARFUM CYTRUSOWE 30 ML",
-     "price": 98.99,
-     "seller": "ProDealPolska",
+     "price": 98.97,
+     "seller": "gorczewska97",
      "source": "base",
-     "url": "https://allegro.pl/oferta/19009390648",
+     "url": "https://allegro.pl/oferta/19177862267",
      "match": 100,
      "flag": false
     }
@@ -724,6 +791,15 @@
     "price": 119.9,
     "monitoring": true,
     "sellers": [
+     {
+      "login": "gorczewska97",
+      "title": "PERFUMY UNISEX SORVELLA SIGNATURE TOBACCO & HONEY PARFUM CYTRUSOWE 30 ML",
+      "sold30": "0",
+      "price": 98.97,
+      "ship": 10.49,
+      "total": 109.46,
+      "url": "https://allegro.pl/oferta/19177862267"
+     },
      {
       "login": "ProDealPolska",
       "title": "PERFUMY UNISEX SORVELLA SIGNATURE TOBACCO & HONEY PARFUM CYTRUSOWE 30 ML",
@@ -743,7 +819,7 @@
       "url": "https://allegro.pl/oferta/19052913093"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 119.9,
@@ -759,6 +835,14 @@
    "url": "https://sorvellaperfume.pl/products/crd-perfumy-unisex-premium-50-ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/42_2c10a505-8392-42a6-beff-fc88777c8617.png?v=1793952892&width=200",
    "offers": [
+    {
+     "channel": "allegro",
+     "title": "Sorvella Perfume CRD 50 ml EDP",
+     "price": 65.99,
+     "url": "https://allegro.pl/produkt/sorvella-perfume-crd-wood-50-ml-edp-71783cd5-655c-4091-be19-dcebe4c559ed?offerId=18501052539",
+     "match": 100,
+     "flag": false
+    },
     {
      "channel": "hebe",
      "title": "SORVELLA PERFUME CRD woda perfumowana męska, 50 ml",
@@ -791,7 +875,7 @@
     "price": 39,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39,
@@ -811,9 +895,7 @@
      "channel": "allegro",
      "title": "WODA PERFUMOWANA DLA MEZCZYZN SORVELLA PERFUME S-901 50 ML",
      "price": 69.99,
-     "seller": "OutletLOO160",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19165679366",
+     "url": "https://allegro.pl/produkt/perfumy-meskie-sorvella-s901-orientalne-korzenne-50-ml-edp-probka-gratis-5fc90297-0774-4b49-9dc9-398c12b30b72?offerId=19165679366",
      "match": 100,
      "flag": false
     }
@@ -833,7 +915,7 @@
       "url": "https://allegro.pl/oferta/19165679366"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99,
@@ -854,7 +936,7 @@
     "price": 99,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99,
@@ -875,7 +957,7 @@
     "price": 99,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99,
@@ -896,7 +978,7 @@
     "price": 99.9,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -916,9 +998,7 @@
      "channel": "allegro",
      "title": "WODA PERFUMOWANA MĘSKA DRZEWNO-KORZENNA SORVELLA S902 50ML",
      "price": 69.99,
-     "seller": "OutletLOO160",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19165693534",
+     "url": "https://allegro.pl/produkt/perfumy-meskie-sorvella-s902-drzewne-korzenne-50-ml-edp-probka-gratis-df4b51fe-dc6a-4048-ad33-9329c04f4ec0?offerId=19165693534",
      "match": 100,
      "flag": false
     }
@@ -938,7 +1018,7 @@
       "url": "https://allegro.pl/oferta/19165693534"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99,
@@ -956,11 +1036,11 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Sorvella Perfume Leonis woda perfumowana spray 10ml",
-     "price": 25.38,
-     "seller": "ToKoMo_pl",
+     "title": "SORVELLA PERFUME Leonis woda perfumowana spray 10ml",
+     "price": 21.99,
+     "seller": "DrogeriaPrymulka",
      "source": "base",
-     "url": "https://allegro.pl/oferta/18725402717",
+     "url": "https://allegro.pl/oferta/18890906571",
      "match": 100,
      "flag": false
     }
@@ -970,6 +1050,24 @@
     "price": 24,
     "monitoring": true,
     "sellers": [
+     {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Leonis woda perfumowana spray 10ml",
+      "sold30": "0",
+      "price": 21.99,
+      "ship": 10.49,
+      "total": 32.48,
+      "url": "https://allegro.pl/oferta/18890906571"
+     },
+     {
+      "login": "alleloombard1260",
+      "title": "PERFUMY DAMSKIE SORVELLA GALAXY LEONIS KWIATOWE ŚWIEŻE PERFUMETKA 10ML EDP",
+      "sold30": "0",
+      "price": 22,
+      "ship": 10.49,
+      "total": 32.49,
+      "url": "https://allegro.pl/oferta/19177401611"
+     },
      {
       "login": "ToKoMo_pl",
       "title": "Sorvella Perfume Leonis woda perfumowana spray 10ml",
@@ -998,18 +1096,9 @@
       "url": "https://allegro.pl/oferta/19048821407"
      },
      {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Leonis woda perfumowana spray 10ml",
-      "sold30": "0",
-      "price": 26.88,
-      "ship": 10.49,
-      "total": 37.37,
-      "url": "https://allegro.pl/oferta/18890906571"
-     },
-     {
       "login": "wizaz_24",
       "title": "Sorvella Perfume Leonis woda perfumowana spray 10ml",
-      "sold30": "[1-5]",
+      "sold30": "0",
       "price": 27.38,
       "ship": 10.49,
       "total": 37.87,
@@ -1028,9 +1117,9 @@
       "login": "eHurtowniaSport",
       "title": "Sorvella Perfume Leonis woda perfumowana spray 10ml",
       "sold30": "0",
-      "price": 27.69,
+      "price": 27.99,
       "ship": 7.99,
-      "total": 35.68,
+      "total": 35.98,
       "url": "https://allegro.pl/oferta/19174434646"
      },
      {
@@ -1050,18 +1139,9 @@
       "ship": 10.49,
       "total": 40.28,
       "url": "https://allegro.pl/oferta/19054984445"
-     },
-     {
-      "login": "TrendyGo",
-      "title": "Leonis Perfumy Sorvella Galaxy 10 ML",
-      "sold30": "[1-5]",
-      "price": 34.9,
-      "ship": 10.49,
-      "total": 45.39,
-      "url": "https://allegro.pl/oferta/18712773705"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -1079,11 +1159,9 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Sorvella Perfume Leonis woda perfumowana spray 50ml",
+     "title": "SORVELLA PERFUME Leonis woda perfumowana spray 50ml",
      "price": 80.99,
-     "seller": "wizaz_24",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18922411665",
+     "url": "https://allegro.pl/produkt/leonis-perfumy-sorvella-galaxy-50-ml-c7679c4e-6d98-4213-9141-acc970ff4518?offerId=18707448704",
      "match": 100,
      "flag": false
     }
@@ -1094,13 +1172,13 @@
     "monitoring": true,
     "sellers": [
      {
-      "login": "wizaz_24",
-      "title": "Sorvella Perfume Leonis woda perfumowana spray 50ml",
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Leonis woda perfumowana spray 50ml",
       "sold30": "0",
       "price": 80.99,
       "ship": 10.49,
       "total": 91.48,
-      "url": "https://allegro.pl/oferta/18922411665"
+      "url": "https://allegro.pl/oferta/18707448704"
      },
      {
       "login": "Perfumeria-pl",
@@ -1124,19 +1202,19 @@
       "login": "ToKoMo_pl",
       "title": "Sorvella Perfume Leonis woda perfumowana spray 50ml",
       "sold30": "[1-5]",
-      "price": 91.44,
+      "price": 92.49,
       "ship": 10.49,
-      "total": 101.93,
+      "total": 102.98,
       "url": "https://allegro.pl/oferta/18921284248"
      },
      {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Leonis woda perfumowana spray 50ml",
+      "login": "wizaz_24",
+      "title": "Sorvella Perfume Leonis woda perfumowana spray 50ml",
       "sold30": "0",
-      "price": 92.5,
+      "price": 92.49,
       "ship": 10.49,
-      "total": 102.99,
-      "url": "https://allegro.pl/oferta/18707448704"
+      "total": 102.98,
+      "url": "https://allegro.pl/oferta/18922411665"
      },
      {
       "login": "Lemur_24",
@@ -1184,7 +1262,7 @@
       "url": "https://allegro.pl/oferta/18965571020"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -1205,7 +1283,7 @@
     "price": 39,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39,
@@ -1226,7 +1304,7 @@
     "price": 39,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39,
@@ -1243,20 +1321,18 @@
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/43_2998f3c3-5737-4f4c-868c-cd3088012a78.png?v=1793952721&width=200",
    "offers": [
     {
-     "channel": "rossmann",
-     "title": "Sorvella V-244 woda perfumowana dla kobiet 50 ml",
-     "price": 119.99,
-     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-244-woda-perfumowana-dla-kobiet-50-ml,2091715,13266",
+     "channel": "allegro",
+     "title": "Sorvella V244 50 ml perfumy damskie",
+     "price": 78.99,
+     "url": "https://allegro.pl/produkt/sorvella-v-244-perfumy-damskie-50-ml-dd6ba626-bb00-4797-927c-552893bd6c7e?offerId=19153088671",
      "match": 100,
      "flag": false
     },
     {
-     "channel": "allegro",
-     "title": "Sorvella V244 50 ml perfumy damskie",
-     "price": 78.99,
-     "seller": "ivete_pl",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19153071311",
+     "channel": "rossmann",
+     "title": "Sorvella V-244 woda perfumowana dla kobiet 50 ml",
+     "price": 119.99,
+     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-244-woda-perfumowana-dla-kobiet-50-ml,2091715,13266",
      "match": 100,
      "flag": false
     }
@@ -1269,7 +1345,7 @@
      {
       "login": "ivete_pl",
       "title": "Sorvella V244 50 ml perfumy damskie",
-      "sold30": "0",
+      "sold30": "[1-5]",
       "price": 78.99,
       "ship": 10.49,
       "total": 89.48,
@@ -1285,7 +1361,7 @@
       "url": "https://allegro.pl/oferta/19153088671"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -1363,7 +1439,7 @@
       "url": "https://allegro.pl/oferta/13694861277"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -1423,7 +1499,7 @@
       "url": "https://allegro.pl/oferta/18188198922"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -1452,10 +1528,8 @@
      "channel": "allegro",
      "title": "SORVELLA PERFUME Galaxy Collection Milky Way EDP 10ml",
      "price": 17.99,
-     "seller": "TagomagoDrogeria",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18708272564",
-     "match": 100,
+     "url": "https://allegro.pl/produkt/nilky-way-perfumy-sorvella-galaxy-10-ml-02891614-9f13-41c1-9067-9880c71e4097?offerId=18708272564",
+     "match": 94,
      "flag": false
     }
    ],
@@ -1472,6 +1546,15 @@
       "ship": 10.49,
       "total": 28.48,
       "url": "https://allegro.pl/oferta/18708272564"
+     },
+     {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Milky Way woda perfumowana spray 10ml",
+      "sold30": "[1-5]",
+      "price": 23,
+      "ship": 10.49,
+      "total": 33.49,
+      "url": "https://allegro.pl/oferta/18707452997"
      },
      {
       "login": "Perfumeria-pl",
@@ -1519,15 +1602,6 @@
       "url": "https://allegro.pl/oferta/18725865600"
      },
      {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Milky Way woda perfumowana spray 10ml",
-      "sold30": "[1-5]",
-      "price": 25.83,
-      "ship": 10.49,
-      "total": 36.32,
-      "url": "https://allegro.pl/oferta/18707452997"
-     },
-     {
       "login": "pachnij_pl",
       "title": "SORVELLA GALAXY COLLECTION MILKY WAY EDP 10ml SPRAY",
       "sold30": "0",
@@ -1555,7 +1629,7 @@
       "url": "https://allegro.pl/oferta/18839221078"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -1575,9 +1649,7 @@
      "channel": "allegro",
      "title": "SORVELLA PERFUME Merger woda perfumowana spray 10ml",
      "price": 17.99,
-     "seller": "DrogeriaPrymulka",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18707452120",
+     "url": "https://allegro.pl/produkt/merger-perfumy-sorvella-galaxy-10-ml-bb457c50-6b50-4d59-8960-29bd3c20ca8c?offerId=18707452120",
      "match": 100,
      "flag": false
     }
@@ -1597,22 +1669,22 @@
       "url": "https://allegro.pl/oferta/18707452120"
      },
      {
-      "login": "TagomagoDrogeria",
-      "title": "SORVELLA PERFUME Galaxy Collection Merger EDP 10ml",
-      "sold30": "0",
-      "price": 21.9,
-      "ship": 10.49,
-      "total": 32.39,
-      "url": "https://allegro.pl/oferta/18708272646"
-     },
-     {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Galaxy Collection Merger EDP 10ml",
       "sold30": "0",
-      "price": 22.29,
+      "price": 23.99,
       "ship": 10.49,
-      "total": 32.78,
+      "total": 34.48,
       "url": "https://allegro.pl/oferta/18708272645"
+     },
+     {
+      "login": "TagomagoDrogeria",
+      "title": "SORVELLA PERFUME Galaxy Collection Merger EDP 10ml",
+      "sold30": "0",
+      "price": 23.99,
+      "ship": 10.49,
+      "total": 34.48,
+      "url": "https://allegro.pl/oferta/18708272646"
      },
      {
       "login": "ToKoMo_pl",
@@ -1669,16 +1741,16 @@
       "url": "https://allegro.pl/oferta/18725865343"
      },
      {
-      "login": "eHurtowniaSport",
+      "login": "FUTBOL90_com",
       "title": "Sorvella Perfume Merger woda perfumowana spray 10ml",
       "sold30": "0",
       "price": 27.69,
       "ship": 7.99,
       "total": 35.68,
-      "url": "https://allegro.pl/oferta/19174434708"
+      "url": "https://allegro.pl/oferta/19096378657"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -1698,9 +1770,7 @@
      "channel": "allegro",
      "title": "SORVELLA PERFUME Andromeda woda perfumowana spray 10ml",
      "price": 17.99,
-     "seller": "DrogeriaPrymulka",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18707453409",
+     "url": "https://allegro.pl/produkt/andromeda-perfumy-sorvella-galaxy-10-ml-3082e17c-e851-4c29-90af-d695864ec607?offerId=18707453409",
      "match": 100,
      "flag": false
     }
@@ -1720,6 +1790,15 @@
       "url": "https://allegro.pl/oferta/18707453409"
      },
      {
+      "login": "Perfumeria-pl",
+      "title": "SORVELLA PERFUME Galaxy Collection Andromeda EDP 10ml",
+      "sold30": "[1-5]",
+      "price": 21.99,
+      "ship": 10.49,
+      "total": 32.48,
+      "url": "https://allegro.pl/oferta/18708272669"
+     },
+     {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Galaxy Collection Andromeda EDP 10ml",
       "sold30": "0",
@@ -1736,15 +1815,6 @@
       "ship": 10.49,
       "total": 32.49,
       "url": "https://allegro.pl/oferta/18346138428"
-     },
-     {
-      "login": "Perfumeria-pl",
-      "title": "SORVELLA PERFUME Galaxy Collection Andromeda EDP 10ml",
-      "sold30": "[1-5]",
-      "price": 22.29,
-      "ship": 10.49,
-      "total": 32.78,
-      "url": "https://allegro.pl/oferta/18708272669"
      },
      {
       "login": "Super-Pharm",
@@ -1801,7 +1871,7 @@
       "url": "https://allegro.pl/oferta/18839220712"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -1821,10 +1891,8 @@
      "channel": "allegro",
      "title": "SORVELLA PERFUME Galaxy Collection Tucana EDP 10ml",
      "price": 17.99,
-     "seller": "Perfumeria-pl",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18708272625",
-     "match": 100,
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=ed1f4a2e-869b-4d8b-8763-8c396cf30ab4&emission_id=a8e0b9aa-b34b-449b-907a-991e015ff2ee&type=OFFER&ts=1796207199161&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18708272625%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DZDgyNDYxNmEtODM0My00N2QxLWExM2YtNDYyM2Q5ZDY4MTRiAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=3fbd8145ea629ff68f634e4851a3276d",
+     "match": 94,
      "flag": false
     }
    ],
@@ -1843,22 +1911,22 @@
       "url": "https://allegro.pl/oferta/18708272625"
      },
      {
-      "login": "TagomagoDrogeria",
-      "title": "SORVELLA PERFUME Galaxy Collection Tucana EDP 10ml",
-      "sold30": "0",
-      "price": 22.97,
-      "ship": 10.49,
-      "total": 33.46,
-      "url": "https://allegro.pl/oferta/18708272480"
-     },
-     {
       "login": "DrogeriaPrymulka",
       "title": "SORVELLA PERFUME Tucana woda perfumowana spray 10ml",
       "sold30": "0",
-      "price": 23.85,
+      "price": 23.96,
       "ship": 10.49,
-      "total": 34.34,
+      "total": 34.45,
       "url": "https://allegro.pl/oferta/18707451703"
+     },
+     {
+      "login": "TagomagoDrogeria",
+      "title": "SORVELLA PERFUME Galaxy Collection Tucana EDP 10ml",
+      "sold30": "0",
+      "price": 23.96,
+      "ship": 10.49,
+      "total": 34.45,
+      "url": "https://allegro.pl/oferta/18708272480"
      },
      {
       "login": "Super-Pharm",
@@ -1924,7 +1992,7 @@
       "url": "https://allegro.pl/oferta/18839221179"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -1944,11 +2012,9 @@
      "channel": "allegro",
      "title": "Sorvella Galaxy Collection Abell Woda perfumowana dla kobiet, 10 ml",
      "price": 23.97,
-     "seller": "Super-Pharm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19055444559",
-     "match": 100,
-     "flag": false
+     "url": "https://allegro.pl/produkt/abell-perfumy-sorvella-galaxy-10-ml-2915f446-b508-46a3-b223-676c167b500a?offerId=19055444559",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -1975,7 +2041,7 @@
       "url": "https://allegro.pl/oferta/18712772194"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -1995,11 +2061,9 @@
      "channel": "allegro",
      "title": "Sorvella Galaxy Black Eye woda perfumowana dla mężczyzn 10 ml",
      "price": 14.99,
-     "seller": "ikeastyle",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18419500618",
-     "match": 100,
-     "flag": false
+     "url": "https://allegro.pl/produkt/black-eye-perfumy-sorvella-galaxy-10-ml-8985bf79-4aa1-49b7-8b6b-e648f2ee2c45?offerId=18419500618",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -2029,19 +2093,28 @@
       "login": "DrogeriaPrymulka",
       "title": "SORVELLA PERFUME Black Eye woda perfumowana spray 10ml",
       "sold30": "0",
-      "price": 21.84,
+      "price": 20.95,
       "ship": 10.49,
-      "total": 32.33,
+      "total": 31.44,
       "url": "https://allegro.pl/oferta/18707444790"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 10ml",
       "sold30": "0",
-      "price": 21.9,
+      "price": 21.62,
       "ship": 10.49,
-      "total": 32.39,
+      "total": 32.11,
       "url": "https://allegro.pl/oferta/18708272529"
+     },
+     {
+      "login": "Perfumeria-pl",
+      "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 10ml",
+      "sold30": "0",
+      "price": 21.72,
+      "ship": 10.49,
+      "total": 32.21,
+      "url": "https://allegro.pl/oferta/18708272667"
      },
      {
       "login": "hotfm",
@@ -2051,15 +2124,6 @@
       "ship": 10.49,
       "total": 32.49,
       "url": "https://allegro.pl/oferta/18346087619"
-     },
-     {
-      "login": "Perfumeria-pl",
-      "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 10ml",
-      "sold30": "0",
-      "price": 22.29,
-      "ship": 10.49,
-      "total": 32.78,
-      "url": "https://allegro.pl/oferta/18708272667"
      },
      {
       "login": "Super-Pharm",
@@ -2098,7 +2162,7 @@
       "url": "https://allegro.pl/oferta/18731719790"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -2116,13 +2180,11 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "SORVELLA GALAXY COLLECTION EYE OF THE GOD 10MLWODA PERFUMOWANA DLA MĘŻCZYZN",
+     "title": "Sorvella Galaxy Eye of the God woda perfumowana męska 10 ml",
      "price": 19.99,
-     "seller": "indizio-perfumy",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18419058508",
-     "match": 100,
-     "flag": false
+     "url": "https://allegro.pl/produkt/sorvella-galaxy-collection-eye-of-the-god-10mlwoda-perfumowana-dla-mezczyzn-40579e74-60af-4412-b5c4-fa42956d16a8?offerId=18419500490",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -2149,7 +2211,7 @@
       "url": "https://allegro.pl/oferta/18419500490"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -2194,19 +2256,28 @@
       "login": "DrogeriaPrymulka",
       "title": "SORVELLA PERFUME Perseus woda perfumowana spray 10ml",
       "sold30": "0",
-      "price": 21.84,
+      "price": 20.95,
       "ship": 10.49,
-      "total": 32.33,
+      "total": 31.44,
       "url": "https://allegro.pl/oferta/18707452574"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Galaxy Collection Perseus EDP 10ml",
       "sold30": "0",
-      "price": 21.9,
+      "price": 21.62,
       "ship": 10.49,
-      "total": 32.39,
+      "total": 32.11,
       "url": "https://allegro.pl/oferta/18708272641"
+     },
+     {
+      "login": "Perfumeria-pl",
+      "title": "SORVELLA PERFUME Galaxy Collection Perseus EDP 10ml",
+      "sold30": "0",
+      "price": 21.72,
+      "ship": 10.49,
+      "total": 32.21,
+      "url": "https://allegro.pl/oferta/18708272651"
      },
      {
       "login": "hotfm",
@@ -2216,15 +2287,6 @@
       "ship": 10.49,
       "total": 32.49,
       "url": "https://allegro.pl/oferta/18336446591"
-     },
-     {
-      "login": "Perfumeria-pl",
-      "title": "SORVELLA PERFUME Galaxy Collection Perseus EDP 10ml",
-      "sold30": "0",
-      "price": 22.29,
-      "ship": 10.49,
-      "total": 32.78,
-      "url": "https://allegro.pl/oferta/18708272651"
      },
      {
       "login": "indizio-perfumy",
@@ -2272,7 +2334,7 @@
       "url": "https://allegro.pl/oferta/18728753867"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -2326,19 +2388,28 @@
       "login": "DrogeriaPrymulka",
       "title": "SORVELLA PERFUME Cocoon woda perfumowana spray 10ml",
       "sold30": "0",
-      "price": 21.84,
+      "price": 20.95,
       "ship": 10.49,
-      "total": 32.33,
+      "total": 31.44,
       "url": "https://allegro.pl/oferta/18707445972"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Galaxy Collection Cocoon EDP 10ml",
       "sold30": "0",
-      "price": 21.9,
+      "price": 21.62,
       "ship": 10.49,
-      "total": 32.39,
+      "total": 32.11,
       "url": "https://allegro.pl/oferta/18720271685"
+     },
+     {
+      "login": "Perfumeria-pl",
+      "title": "SORVELLA PERFUME Galaxy Collection Cocoon EDP 10ml",
+      "sold30": "0",
+      "price": 21.72,
+      "ship": 10.49,
+      "total": 32.21,
+      "url": "https://allegro.pl/oferta/18720271664"
      },
      {
       "login": "hotfm",
@@ -2348,15 +2419,6 @@
       "ship": 10.49,
       "total": 32.49,
       "url": "https://allegro.pl/oferta/18346345517"
-     },
-     {
-      "login": "Perfumeria-pl",
-      "title": "SORVELLA PERFUME Galaxy Collection Cocoon EDP 10ml",
-      "sold30": "0",
-      "price": 22.29,
-      "ship": 10.49,
-      "total": 32.78,
-      "url": "https://allegro.pl/oferta/18720271664"
      },
      {
       "login": "Super-Pharm",
@@ -2395,7 +2457,7 @@
       "url": "https://allegro.pl/oferta/19084521478"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 24,
@@ -2414,10 +2476,8 @@
     {
      "channel": "allegro",
      "title": "Cocoon Perfumy Sorvella Galaxy 50 ML",
-     "price": 82.99,
-     "seller": "BellaLuna",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19008132329",
+     "price": 80.99,
+     "url": "https://allegro.pl/produkt/cocoon-perfumy-sorvella-galaxy-50-ml-2226ca97-9954-4347-a6f3-bd5fa17080fd?offerId=19008132329",
      "match": 100,
      "flag": false
     }
@@ -2431,9 +2491,9 @@
       "login": "BellaLuna",
       "title": "Cocoon Perfumy Sorvella Galaxy 50 ML",
       "sold30": "[1-5]",
-      "price": 82.99,
+      "price": 80.99,
       "ship": 10.49,
-      "total": 93.48,
+      "total": 91.48,
       "url": "https://allegro.pl/oferta/19008132329"
      },
      {
@@ -2482,7 +2542,7 @@
       "url": "https://allegro.pl/oferta/18954353607"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -2500,11 +2560,11 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Woda perfumowana Sorvella Perseus 50 ml",
+     "title": "SORVELLA PERFUME Perseus woda perfumowana spray 50ml",
      "price": 80.99,
-     "seller": "BellaLuna",
+     "seller": "DrogeriaPrymulka",
      "source": "base",
-     "url": "https://allegro.pl/oferta/19008250171",
+     "url": "https://allegro.pl/oferta/18707450743",
      "match": 100,
      "flag": false
     }
@@ -2515,39 +2575,30 @@
     "monitoring": true,
     "sellers": [
      {
-      "login": "BellaLuna",
-      "title": "Woda perfumowana Sorvella Perseus 50 ml",
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Perseus woda perfumowana spray 50ml",
       "sold30": "[1-5]",
       "price": 80.99,
       "ship": 10.49,
       "total": 91.48,
-      "url": "https://allegro.pl/oferta/19008250171"
+      "url": "https://allegro.pl/oferta/18707450743"
      },
      {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Galaxy Collection Perseus EDP 50ml",
       "sold30": "[1-5]",
-      "price": 88.84,
+      "price": 95.88,
       "ship": 10.49,
-      "total": 99.33,
+      "total": 106.37,
       "url": "https://allegro.pl/oferta/18729762855"
-     },
-     {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Perseus woda perfumowana spray 50ml",
-      "sold30": "[1-5]",
-      "price": 89.45,
-      "ship": 10.49,
-      "total": 99.94,
-      "url": "https://allegro.pl/oferta/18707450743"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Galaxy Collection Perseus EDP 50ml",
       "sold30": "0",
-      "price": 89.57,
+      "price": 95.88,
       "ship": 10.49,
-      "total": 100.06,
+      "total": 106.37,
       "url": "https://allegro.pl/oferta/18729762863"
      },
      {
@@ -2567,6 +2618,15 @@
       "ship": 10.49,
       "total": 106.5,
       "url": "https://allegro.pl/oferta/19017864110"
+     },
+     {
+      "login": "BellaLuna",
+      "title": "Woda perfumowana Sorvella Perseus 50 ml",
+      "sold30": "[1-5]",
+      "price": 96.57,
+      "ship": 10.49,
+      "total": 107.06,
+      "url": "https://allegro.pl/oferta/19008250171"
      },
      {
       "login": "Lemur_24",
@@ -2605,7 +2665,7 @@
       "url": "https://allegro.pl/oferta/18459212664"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -2620,7 +2680,16 @@
    "our_price": 119.9,
    "url": "https://sorvellaperfume.pl/products/eye-of-god-perfumy-meskie-sorvella-galaxy-50-ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/30_2a8aecb8-661c-4e6c-8825-4e2d0ce58956.png?v=1788944570&width=200",
-   "offers": []
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Sorvella perfumy męskie Sorvella Galaxy Eye of God 50ml",
+     "price": 102.3,
+     "url": "https://allegro.pl/produkt/eye-of-god-perfumy-sorvella-galaxy-50-ml-9db67bcf-b392-4380-9395-25f32e3e397a?offerId=18459212620",
+     "match": 100,
+     "flag": false
+    }
+   ]
   },
   {
    "id": "black-eye-perfumy-meskie-sorvella-galaxy-50-ml",
@@ -2632,12 +2701,10 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "SORVELLA GALAXY COLLECTION BLACK EYE EDP 50ml SPRAY",
+     "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 50ml",
      "price": 80.99,
-     "seller": "Lemur_24",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18728737813",
-     "match": 100,
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=d3a82771-5d2d-4672-8c47-3849cc14bec3&emission_id=e8534744-5b07-4d82-9d68-b3efc7ecd3c5&type=OFFER&ts=1796207250069&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18729473686%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DZDgyNDYxNmEtODM0My00N2QxLWExM2YtNDYyM2Q5ZDY4MTRiAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=96eaf9891d6495473fe19f4400ae9d09",
+     "match": 94,
      "flag": false
     }
    ],
@@ -2647,21 +2714,39 @@
     "monitoring": true,
     "sellers": [
      {
-      "login": "Lemur_24",
-      "title": "SORVELLA GALAXY COLLECTION BLACK EYE EDP 50ml SPRAY",
-      "sold30": "0",
+      "login": "Perfumeria-pl",
+      "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 50ml",
+      "sold30": "[1-5]",
       "price": 80.99,
-      "ship": 9.99,
-      "total": 90.98,
-      "url": "https://allegro.pl/oferta/18728737813"
+      "ship": 10.49,
+      "total": 91.48,
+      "url": "https://allegro.pl/oferta/18729473686"
+     },
+     {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Black Eye woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 95.88,
+      "ship": 10.49,
+      "total": 106.37,
+      "url": "https://allegro.pl/oferta/18707445352"
+     },
+     {
+      "login": "TagomagoDrogeria",
+      "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 50ml",
+      "sold30": "0",
+      "price": 95.88,
+      "ship": 10.49,
+      "total": 106.37,
+      "url": "https://allegro.pl/oferta/18729473749"
      },
      {
       "login": "pachnij_pl",
       "title": "SORVELLA GALAXY COLLECTION BLACK EYE EDP 50ml SPRAY",
       "sold30": "[1-5]",
-      "price": 80.99,
+      "price": 95.89,
       "ship": 9.99,
-      "total": 90.98,
+      "total": 105.88,
       "url": "https://allegro.pl/oferta/18731719848"
      },
      {
@@ -2674,22 +2759,13 @@
       "url": "https://allegro.pl/oferta/19055444067"
      },
      {
-      "login": "Perfumeria-pl",
-      "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 50ml",
-      "sold30": "[1-5]",
-      "price": 96.39,
-      "ship": 10.49,
-      "total": 106.88,
-      "url": "https://allegro.pl/oferta/18729473686"
-     },
-     {
-      "login": "TagomagoDrogeria",
-      "title": "SORVELLA PERFUME Galaxy Collection Black Eye EDP 50ml",
+      "login": "Lemur_24",
+      "title": "SORVELLA GALAXY COLLECTION BLACK EYE EDP 50ml SPRAY",
       "sold30": "0",
-      "price": 96.42,
-      "ship": 10.49,
-      "total": 106.91,
-      "url": "https://allegro.pl/oferta/18729473749"
+      "price": 96.87,
+      "ship": 9.99,
+      "total": 106.86,
+      "url": "https://allegro.pl/oferta/18728737813"
      },
      {
       "login": "www_tersorte_pl",
@@ -2699,15 +2775,6 @@
       "ship": 10.49,
       "total": 109.66,
       "url": "https://allegro.pl/oferta/18715198266"
-     },
-     {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Black Eye woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 100.73,
-      "ship": 10.49,
-      "total": 111.22,
-      "url": "https://allegro.pl/oferta/18707445352"
      },
      {
       "login": "stylemania-pl",
@@ -2737,7 +2804,7 @@
       "url": "https://allegro.pl/oferta/18459212642"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -2752,13 +2819,23 @@
    "our_price": 119.9,
    "url": "https://sorvellaperfume.pl/products/abell-perfumy-damskie-sorvella-galaxy-50-ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/25_e571672b-acdb-41b5-b57c-f56343325a55.png?v=1788944569&width=200",
-   "offers": [],
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Sorvella Galaxy, Abell edp., 50 ml",
+     "price": 75,
+     "url": "https://allegrolokalnie.pl/oferta/sorvella-galaxy-abell-edp-50-ml?rep=1089953689",
+     "seller": "Prywatny sprzedawca",
+     "match": 100,
+     "flag": false
+    }
+   ],
    "base": {
     "allegro_offer": "18742577216",
     "price": 99.9,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -2778,9 +2855,7 @@
      "channel": "allegro",
      "title": "SORVELLA PERFUME Andromeda woda perfumowana spray 50ml",
      "price": 80.99,
-     "seller": "DrogeriaPrymulka",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18707447252",
+     "url": "https://allegro.pl/produkt/andromeda-perfumy-damskie-sorvella-galaxy-50-ml-4c36f679-3bc5-497d-b27d-c7df6717786c?offerId=18707447252",
      "match": 100,
      "flag": false
     }
@@ -2827,15 +2902,6 @@
       "url": "https://allegro.pl/oferta/18731719729"
      },
      {
-      "login": "ToKoMo_pl",
-      "title": "Sorvella Perfume Andromeda woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 93.51,
-      "ship": 10.49,
-      "total": 104,
-      "url": "https://allegro.pl/oferta/18727773525"
-     },
-     {
       "login": "Super-Pharm",
       "title": "Sorvella Galaxy Collection Andromeda Woda perfumowana dla kobiet, 5...",
       "sold30": "0",
@@ -2854,15 +2920,6 @@
       "url": "https://allegro.pl/oferta/18728729003"
      },
      {
-      "login": "wizaz_24",
-      "title": "Sorvella Perfume Andromeda woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 99.01,
-      "ship": 10.49,
-      "total": 109.5,
-      "url": "https://allegro.pl/oferta/18728930888"
-     },
-     {
       "login": "www_tersorte_pl",
       "title": "SORVELLA Galaxy Collection Andromeda EDP spray 50ml",
       "sold30": "0",
@@ -2879,9 +2936,27 @@
       "ship": 10.49,
       "total": 112.43,
       "url": "https://allegro.pl/oferta/18839219914"
+     },
+     {
+      "login": "MISiKO-Uroda",
+      "title": "Sorvella perfumy damskie Sorvella Galaxy Andromeda 50ml",
+      "sold30": "0",
+      "price": 102.3,
+      "ship": 10.49,
+      "total": 112.79,
+      "url": "https://allegro.pl/oferta/18454407637"
+     },
+     {
+      "login": "MISiKO-Dom",
+      "title": "Sorvella perfumy damskie Sorvella Galaxy Andromeda 50ml",
+      "sold30": "0",
+      "price": 102.3,
+      "ship": 10.49,
+      "total": 112.79,
+      "url": "https://allegro.pl/oferta/18457272902"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -2923,7 +2998,7 @@
       "url": "https://allegro.pl/oferta/19054836516"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -2938,13 +3013,22 @@
    "our_price": 119.9,
    "url": "https://sorvellaperfume.pl/products/milky-way-perfumy-damskie-sorvella-galaxy-50-ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/22_0dba3978-7eb5-49d0-91b1-225f7cd73443.png?v=1788944569&width=200",
-   "offers": [],
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Perfumy Damskie Waniliowe Zamiennik EDP SORVELLA GALAXY Milky Way 50 ml",
+     "price": 93.81,
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=453c5dbf-01ea-4182-8ce1-74576edf04d0&emission_id=902d9c4b-6d4b-4bee-af1f-d115dcab3101&type=OFFER&ts=1796207264107&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18720270211%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DMDIyMzEwM2ItZGY4YS00MjliLThmYjItMjNlOGU0ZjcyYWM0AA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=82b08ffc6360f8d1213fd9e148aa7ecd",
+     "match": 88,
+     "flag": true
+    }
+   ],
    "base": {
     "allegro_offer": "18720270211",
     "price": 99.9,
     "monitoring": true,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -2962,11 +3046,9 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "WODA PERFUMOWANA SORVELLA PERFUME S500 50 ML EDP",
-     "price": 69.99,
-     "seller": "OutletLOO160",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19165733810",
+     "title": "Sorvella S500 50 ml bez kartonika Męskie Perfumy Premium",
+     "price": 45,
+     "url": "https://allegro.pl/produkt/sorvella-s-500-50-ml-meskie-perfumy-premium-06926df1-a9ff-4f40-9598-cc52da6a2651?offerId=18688220715",
      "match": 100,
      "flag": false
     }
@@ -2995,7 +3077,7 @@
       "url": "https://allegro.pl/oferta/18524207372"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -3012,20 +3094,18 @@
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/43_49239829-e910-4587-b2d7-9fd0c4c68e08.png?v=1793965076&width=200",
    "offers": [
     {
-     "channel": "rossmann",
-     "title": "Sorvella V-237 woda perfumowana dla kobiet 50 ml",
-     "price": 119.99,
-     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-237-woda-perfumowana-dla-kobiet-50-ml,2091713,13266",
+     "channel": "allegro",
+     "title": "Sorvella V237 50 ml perfumy damskie",
+     "price": 69.8,
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-perfume-50-ml-kwiatowa-3b47b2c7-ad7e-44eb-b468-ad7f12743c4c?offerId=19153077966",
      "match": 100,
      "flag": false
     },
     {
-     "channel": "allegro",
-     "title": "Sorvella V237 50 ml perfumy damskie",
-     "price": 69.8,
-     "seller": "ivete_pl",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19153077966",
+     "channel": "rossmann",
+     "title": "Sorvella V-237 woda perfumowana dla kobiet 50 ml",
+     "price": 119.99,
+     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-V-237-woda-perfumowana-dla-kobiet-50-ml,2091713,13266",
      "match": 100,
      "flag": false
     }
@@ -3126,7 +3206,7 @@
       "url": "https://allegro.pl/oferta/18799419506"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -3144,13 +3224,11 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "SORVELLA PREMIUM SUN 50ML WODA PERFUMOWANA UNISEX DAMSKA MĘSKA",
-     "price": 84.99,
-     "seller": "indizio-perfumy",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18161816114",
-     "match": 100,
-     "flag": false
+     "title": "Perfumy SORVELLA SUN 50 ml Unisex + próbka GRATIS",
+     "price": 59,
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=80c1d923-f9e3-4c95-9765-0ab7ba994040&emission_id=3a51cd14-920f-4115-839c-f67e77646eda&type=OFFER&ts=1796207274197&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18695076402%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DZDYxMTk5YTQtYWVmOC00ZjY0LTg2NzYtOGZmMTVhOGQyODdkAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=670179de5ff885537f13bef70e6150cd",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -3177,7 +3255,7 @@
       "url": "https://allegro.pl/oferta/18161817037"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -3197,9 +3275,7 @@
      "channel": "allegro",
      "title": "SORVELLA PERFUME Mountain Woodall woda perfumowana spray 10ml",
      "price": 30.99,
-     "seller": "DrogeriaPrymulka",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18976192111",
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=da2bf398-8e53-4277-bacd-548a100f250c&emission_id=946534c0-58bd-4ba6-a01b-b4258ebb3591&type=OFFER&ts=1796207277581&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18979473531%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DZDgyNDYxNmEtODM0My00N2QxLWExM2YtNDYyM2Q5ZDY4MTRiAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=45421a7f2c57c15eb24ae81cafe05d06",
      "match": 100,
      "flag": false
     }
@@ -3282,7 +3358,7 @@
       "url": "https://allegro.pl/oferta/18954353649"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39.9,
@@ -3336,9 +3412,9 @@
       "login": "DrogeriaPrymulka",
       "title": "SORVELLA PERFUME Mountain Granite woda perfumowana spray 10ml",
       "sold30": "0",
-      "price": 30.12,
+      "price": 30.99,
       "ship": 10.49,
-      "total": 40.61,
+      "total": 41.48,
       "url": "https://allegro.pl/oferta/18707443927"
      },
      {
@@ -3405,7 +3481,7 @@
       "url": "https://allegro.pl/oferta/18839220566"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 31,
@@ -3459,18 +3535,18 @@
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Mountain Sugarloaf EDP 10ml",
       "sold30": "0",
-      "price": 27.66,
+      "price": 27.3,
       "ship": 10.49,
-      "total": 38.15,
+      "total": 37.79,
       "url": "https://allegro.pl/oferta/18720637629"
      },
      {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Sugarloaf EDP 10ml",
       "sold30": "[1-5]",
-      "price": 28.15,
+      "price": 27.42,
       "ship": 10.49,
-      "total": 38.64,
+      "total": 37.91,
       "url": "https://allegro.pl/oferta/18720637464"
      },
      {
@@ -3528,7 +3604,7 @@
       "url": "https://allegro.pl/oferta/18906969671"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 31,
@@ -3546,11 +3622,9 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "SORVELLA S-722 50ML WODA PERFUMOWANA DLA MĘŻCZYZN PERFUMY MĘSKIE",
+     "title": "Sorvella S-722 Woda Perfumowana dla Mężczyzn 50 ml",
      "price": 64.99,
-     "seller": "indizio-perfumy",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18436384484",
+     "url": "https://allegro.pl/produkt/sorvella-s-722-50ml-woda-perfumowana-dla-mezczyzn-perfumy-meskie-ac48c295-cc97-4f78-aed0-3fd53fb60ec1?offerId=18438927671",
      "match": 100,
      "flag": false
     }
@@ -3597,7 +3671,7 @@
       "url": "https://allegro.pl/oferta/18824809806"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -3614,20 +3688,18 @@
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/42_b86e5609-b878-407a-9ddc-5723f93e078a.png?v=1793952634&width=200",
    "offers": [
     {
-     "channel": "rossmann",
-     "title": "Sorvella S-656 woda perfumowana dla mężczyzn 50 ml",
-     "price": 119.99,
-     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-S-656-woda-perfumowana-dla-mezczyzn-50-ml,2091717,13259",
+     "channel": "allegro",
+     "title": "Sorvella S 656 perfumy 50 ml",
+     "price": 68,
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-perfume-swieza-morska-50-ml-d1b30f2a-7328-4310-976a-c6ad46bb6797?offerId=18578767745",
      "match": 100,
      "flag": false
     },
     {
-     "channel": "allegro",
-     "title": "SORVELLA S-656 - Męska Woda Perfumowana, 50 ml",
-     "price": 74,
-     "seller": "krzysiekrzab",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18911419496",
+     "channel": "rossmann",
+     "title": "Sorvella S-656 woda perfumowana dla mężczyzn 50 ml",
+     "price": 119.99,
+     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-S-656-woda-perfumowana-dla-mezczyzn-50-ml,2091717,13259",
      "match": 100,
      "flag": false
     }
@@ -3656,7 +3728,7 @@
       "url": "https://allegro.pl/oferta/18911480324"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -3676,11 +3748,9 @@
      "channel": "allegro",
      "title": "Sorvella JO LO 50 ml Perfumy Premium New Collection 2025",
      "price": 60,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/17998625295",
-     "match": 100,
-     "flag": false
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-perfume-jo-lo-50-ml-3e2a9081-9b0a-4045-851a-72dc357cd806?offerId=17998625295",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -3725,7 +3795,7 @@
       "url": "https://allegro.pl/oferta/17942405631"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -3745,11 +3815,9 @@
      "channel": "allegro",
      "title": "Sorvella SHY 50 ml Perfumy Premium New Collection 2025",
      "price": 58,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/17998752742",
-     "match": 100,
-     "flag": false
+     "url": "https://allegro.pl/produkt/sorvella-premium-shy-50ml-woda-perfumowana-dla-kobiet-perfumy-damskie-5bb3c781-41fd-4da1-870b-76f2b5eb79f0?offerId=17998752742",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -3785,7 +3853,7 @@
       "url": "https://allegro.pl/oferta/17942405551"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -3803,11 +3871,9 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Sorvella S-717 For Him woda perfumowana męska 50 ml",
+     "title": "Perfumy męskie SORVELLA S-717 Scandal 50 ml Orientalne + próbka GRATIS",
      "price": 59,
-     "seller": "ikeastyle",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18422573257",
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=f42b1106-afc0-4865-8b4f-dd1bb844a1ef&emission_id=e60637f4-6fd8-45d2-ab49-b5166e3c6fcb&type=OFFER&ts=1796207300775&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18694938332%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DODFkYzAzMGItZWZlMy00YjVmLWE3NDItODY4OGI4ZjBmZGEwAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=d6a61e863e93e2708cb168c22edd7fb3",
      "match": 100,
      "flag": false
     }
@@ -3818,6 +3884,15 @@
     "monitoring": true,
     "sellers": [
      {
+      "login": "indizio-perfumy",
+      "title": "SORVELLA S-717 50ML WODA PERFUMOWANA DLA MĘŻCZYZN PERFUMY MĘSKIE",
+      "sold30": "0",
+      "price": 59,
+      "ship": 10.49,
+      "total": 69.49,
+      "url": "https://allegro.pl/oferta/18422566546"
+     },
+     {
       "login": "ikeastyle",
       "title": "Sorvella S-717 For Him woda perfumowana męska 50 ml",
       "sold30": "[1-5]",
@@ -3825,15 +3900,6 @@
       "ship": 10.49,
       "total": 69.49,
       "url": "https://allegro.pl/oferta/18422573257"
-     },
-     {
-      "login": "indizio-perfumy",
-      "title": "SORVELLA S-717 50ML WODA PERFUMOWANA DLA MĘŻCZYZN PERFUMY MĘSKIE",
-      "sold30": "0",
-      "price": 64.99,
-      "ship": 10.49,
-      "total": 75.48,
-      "url": "https://allegro.pl/oferta/18422566546"
      },
      {
       "login": "OutletLOO160",
@@ -3845,7 +3911,7 @@
       "url": "https://allegro.pl/oferta/19165618010"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -3860,7 +3926,16 @@
    "our_price": 119.9,
    "url": "https://sorvellaperfume.pl/products/peach-perfumy-damskie-premium-50-ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/43_49239829-e910-4587-b2d7-9fd0c4c68e08.png?v=1793965076&width=200",
-   "offers": []
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Sorvella PEACH 50 ml Perfumy Premium Unisex New Collection 2025",
+     "price": 79,
+     "url": "https://allegro.pl/produkt/sorevlla-premium-peach-50ml-woda-perfumowana-unisex-perfumy-damskie-meskie-f0ae8a7c-e7b1-49bd-bcf0-0fbf0ed3afcc?offerId=17998563387",
+     "match": 88,
+     "flag": true
+    }
+   ]
   },
   {
    "id": "v622-perfect-elixir-slodkie-perfumy-damskie-sorvella",
@@ -3874,9 +3949,7 @@
      "channel": "allegro",
      "title": "SORVELLA V622 PERFUMY 50ML",
      "price": 53.24,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18689610066",
+     "url": "https://allegro.pl/produkt/sorvella-v-622-50ml-woda-perfumowana-dla-kobiet-perfumy-damskie-f26c317d-b844-4de1-a83e-8306926c4ac1?offerId=18689610066",
      "match": 100,
      "flag": false
     }
@@ -3905,7 +3978,7 @@
       "url": "https://allegro.pl/oferta/19169160290"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -3925,9 +3998,7 @@
      "channel": "allegro",
      "title": "Perfumy damskie SORVELLA V618 Million Gold For Her Słodkie 50 ml",
      "price": 69.99,
-     "seller": "OutletLOO160",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19165645724",
+     "url": "https://allegro.pl/produkt/perfumy-damskie-sorvella-v618-million-gold-for-her-slodkie-50-ml-gratis-fa3e9100-5510-4a03-898d-b27168839c1f?offerId=19165645724",
      "match": 100,
      "flag": false
     }
@@ -3947,7 +4018,7 @@
       "url": "https://allegro.pl/oferta/19165645724"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 99.9,
@@ -3967,9 +4038,7 @@
      "channel": "allegro",
      "title": "Sorvella V225 Perfumy 50 ml",
      "price": 53.9,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18688512366",
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-perfume-kwiatowa-50-ml-2dac1d5a-9516-4475-8de3-81fdb0d62275?offerId=18688512366",
      "match": 100,
      "flag": false
     }
@@ -4016,7 +4085,7 @@
       "url": "https://allegro.pl/oferta/18744887385"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -4067,6 +4136,51 @@
       "url": "https://allegro.pl/oferta/19169125002"
      },
      {
+      "login": "Lemur_24",
+      "title": "SORVELLA S70 EDP 50ml",
+      "sold30": "0",
+      "price": 79.77,
+      "ship": 9.99,
+      "total": 89.76,
+      "url": "https://allegro.pl/oferta/19179401740"
+     },
+     {
+      "login": "pachnij_pl",
+      "title": "SORVELLA S70 EDP 50ml",
+      "sold30": "0",
+      "price": 80.6,
+      "ship": 9.99,
+      "total": 90.59,
+      "url": "https://allegro.pl/oferta/19179421925"
+     },
+     {
+      "login": "manada",
+      "title": "Sorvella Perfume S70 For Men Woda perfumowana, 50 ml",
+      "sold30": "0",
+      "price": 83.11,
+      "ship": 10.49,
+      "total": 93.6,
+      "url": "https://allegro.pl/oferta/18357609762"
+     },
+     {
+      "login": "arabskie-perfumy",
+      "title": "Sorvella S70 For Men EDP 50ml",
+      "sold30": "0",
+      "price": 83.49,
+      "ship": 10.49,
+      "total": 93.98,
+      "url": "https://allegro.pl/oferta/19086259256"
+     },
+     {
+      "login": "pachnidelko-pl",
+      "title": "Sorvella S70 For Men EDP 50ml",
+      "sold30": "0",
+      "price": 83.49,
+      "ship": 10.49,
+      "total": 93.98,
+      "url": "https://allegro.pl/oferta/19086261754"
+     },
+     {
       "login": "ivete_pl",
       "title": "Sorvella S70 50 ml perfumy męskie orientalne",
       "sold30": "0",
@@ -4076,7 +4190,7 @@
       "url": "https://allegro.pl/oferta/10798154525"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -4093,20 +4207,10 @@
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/42_2c10a505-8392-42a6-beff-fc88777c8617.png?v=1793952892&width=200",
    "offers": [
     {
-     "channel": "rossmann",
-     "title": "Sorvella S-526 woda perfumowana dla mężczyzn 50 ml",
-     "price": 119.99,
-     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-S-526-woda-perfumowana-dla-mezczyzn-50-ml,2091719,13259",
-     "match": 100,
-     "flag": false
-    },
-    {
      "channel": "allegro",
      "title": "SORVELLA S526 Męska Woda Perfumowana 50 ml",
      "price": 68.9,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18929636868",
+     "url": "https://allegro.pl/produkt/sorvella-s-526-meska-woda-perfumowana-50-ml-b741dfd7-ab2b-46e5-881b-bc6a78e84c77?offerId=18929636868",
      "match": 100,
      "flag": false
     }
@@ -4162,7 +4266,7 @@
       "url": "https://allegro.pl/oferta/19032944870"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -4179,20 +4283,18 @@
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/42_2c10a505-8392-42a6-beff-fc88777c8617.png?v=1793952892&width=200",
    "offers": [
     {
-     "channel": "rossmann",
-     "title": "Sorvella S-612 woda perfumowana dla mężczyzn 50 ml",
-     "price": 119.99,
-     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-S-612-woda-perfumowana-dla-mezczyzn-50-ml,2091721,13259",
+     "channel": "allegro",
+     "title": "Sorvella S612 Perfumy męskie 50 ml",
+     "price": 58.9,
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-perfume-drzewna-50-ml-65cb704a-3f9b-4fdd-89a6-e5ba253616fd?offerId=18688310666",
      "match": 100,
      "flag": false
     },
     {
-     "channel": "allegro",
-     "title": "Sorvella S612 Perfumy męskie 50 ml",
-     "price": 58.9,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18688310666",
+     "channel": "rossmann",
+     "title": "Sorvella S-612 woda perfumowana dla mężczyzn 50 ml",
+     "price": 119.99,
+     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-S-612-woda-perfumowana-dla-mezczyzn-50-ml,2091721,13259",
      "match": 100,
      "flag": false
     }
@@ -4293,7 +4395,7 @@
       "url": "https://allegro.pl/oferta/19138887818"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -4336,7 +4438,7 @@
      {
       "login": "hotfm",
       "title": "Sorvella V238 50 ml Perfumy damskie Premium",
-      "sold30": "[1-5]",
+      "sold30": "[6-10]",
       "price": 52.25,
       "ship": 10.49,
       "total": 62.74,
@@ -4424,7 +4526,7 @@
       "url": "https://allegro.pl/oferta/18799823481"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -4444,11 +4546,9 @@
      "channel": "allegro",
      "title": "SORVELLA WOODALL 50 ML NEW MOUNTAIN COLLECTION",
      "price": 84.5,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/17887092082",
-     "match": 100,
-     "flag": false
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-perfume-new-mountain-collection-50-ml-9850c165-df1d-43a7-8caa-150b71833aca?offerId=17887092082",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -4459,7 +4559,7 @@
      {
       "login": "hotfm",
       "title": "SORVELLA WOODALL 50 ML NEW MOUNTAIN COLLECTION",
-      "sold30": "[1-5]",
+      "sold30": "[6-10]",
       "price": 84.5,
       "ship": 10.49,
       "total": 94.99,
@@ -4511,31 +4611,31 @@
       "url": "https://allegro.pl/oferta/18865372135"
      },
      {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Mountain Woodall woda perfumowana spray 50ml",
+      "sold30": "[1-5]",
+      "price": 112.68,
+      "ship": 10.49,
+      "total": 123.17,
+      "url": "https://allegro.pl/oferta/18707454971"
+     },
+     {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Woodall woda perfumowana spray 50ml",
       "sold30": "0",
-      "price": 115.48,
+      "price": 114.1,
       "ship": 10.49,
-      "total": 125.97,
+      "total": 124.59,
       "url": "https://allegro.pl/oferta/18980601180"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Mountain Woodall woda perfumowana spray 50ml",
       "sold30": "0",
-      "price": 117.07,
+      "price": 114.96,
       "ship": 10.49,
-      "total": 127.56,
+      "total": 125.45,
       "url": "https://allegro.pl/oferta/18980417403"
-     },
-     {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Mountain Woodall woda perfumowana spray 50ml",
-      "sold30": "[1-5]",
-      "price": 117.49,
-      "ship": 10.49,
-      "total": 127.98,
-      "url": "https://allegro.pl/oferta/18707454971"
      },
      {
       "login": "pachnij_pl",
@@ -4547,7 +4647,7 @@
       "url": "https://allegro.pl/oferta/19097170023"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -4567,11 +4667,9 @@
      "channel": "allegro",
      "title": "SORVELLA SUGARLOAF 50 ML MOUNTAIN NEW COLLECTION",
      "price": 85.4,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/17887071869",
-     "match": 100,
-     "flag": false
+     "url": "https://allegro.pl/produkt/sorvella-surarloaf-50-ml-mountain-new-collection-042d535e-bb6a-4dfa-aa66-40dbaec26e6a?offerId=17887071869",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -4625,31 +4723,31 @@
       "url": "https://allegro.pl/oferta/18865375909"
      },
      {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Mountain Sugarloaf woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 112.68,
+      "ship": 10.49,
+      "total": 123.17,
+      "url": "https://allegro.pl/oferta/18707454470"
+     },
+     {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Sugarloaf EDP 50ml",
       "sold30": "0",
-      "price": 115.48,
+      "price": 114.1,
       "ship": 10.49,
-      "total": 125.97,
+      "total": 124.59,
       "url": "https://allegro.pl/oferta/18729763023"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Mountain Sugarloaf EDP 50ml",
       "sold30": "0",
-      "price": 117.07,
+      "price": 114.96,
       "ship": 10.49,
-      "total": 127.56,
+      "total": 125.45,
       "url": "https://allegro.pl/oferta/18729763009"
-     },
-     {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Mountain Sugarloaf woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 117.49,
-      "ship": 10.49,
-      "total": 127.98,
-      "url": "https://allegro.pl/oferta/18707454470"
      },
      {
       "login": "TrendyGo",
@@ -4670,7 +4768,7 @@
       "url": "https://allegro.pl/oferta/18685959888"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -4688,13 +4786,11 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Sorvella Perfume Mountain Granite woda perfumowana spray 50ml",
-     "price": 155.73,
-     "seller": "Teknashop_Ltd_UK",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19036011362",
-     "match": 100,
-     "flag": false
+     "title": "Perfumy unisex SORVELLA MOUNTAIN COLLECTION GRANITE 50 ML drzewne ambrowe",
+     "price": 111,
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=24b88a06-6e04-43b0-b37b-cfd9335196ad&emission_id=fec8e653-1591-4c46-bc99-a5a08c9df15b&type=OFFER&ts=1796207338103&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18871786171%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DZDYxMTk5YTQtYWVmOC00ZjY0LTg2NzYtOGZmMTVhOGQyODdkAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=62add9868985488fa4b8e8adff5ab212",
+     "match": 82,
+     "flag": true
     }
    ],
    "base": {
@@ -4703,33 +4799,6 @@
     "monitoring": true,
     "sellers": [
      {
-      "login": "Teknashop_Ltd_UK",
-      "title": "Sorvella Perfume Mountain Granite woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 155.73,
-      "ship": 55,
-      "total": 210.73,
-      "url": "https://allegro.pl/oferta/19036011362"
-     },
-     {
-      "login": "Trade_Horizon",
-      "title": "Sorvella Mountain Collection Granite woda perfumowana unisex, 50 ml",
-      "sold30": "0",
-      "price": 178.39,
-      "ship": 27,
-      "total": 205.39,
-      "url": "https://allegro.pl/oferta/19070280828"
-     },
-     {
-      "login": "LifeMeansBeauty",
-      "title": "Sorvella, Mountain Collection Granite, Eau De Parfum, Unisex, 50 ml",
-      "sold30": "0",
-      "price": 205,
-      "ship": 20,
-      "total": 225,
-      "url": "https://allegro.pl/oferta/19032943116"
-     },
-     {
       "login": "Grassoise",
       "title": "Sorvella, Mountain Collection Granite, Eau De Parfum, Unisex, 50 ml",
       "sold30": "0",
@@ -4737,18 +4806,9 @@
       "ship": 20,
       "total": 225,
       "url": "https://allegro.pl/oferta/19138887404"
-     },
-     {
-      "login": "Chosly",
-      "title": "Sorvella, Mountain Collection Granite, Eau De Parfum, Unisex, 50 ml",
-      "sold30": "0",
-      "price": 217.99,
-      "ship": 0,
-      "total": 217.99,
-      "url": "https://allegro.pl/oferta/18995823222"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -4766,13 +4826,11 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "SORVELLA MOUNTAIN BLANCA 50ML WODA PERFUMOWANA UNISEX DAMSKA MĘSKA",
-     "price": 129,
-     "seller": "TrendyGo",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18712784960",
-     "match": 100,
-     "flag": false
+     "title": "Perfumy unisex SORVELLA MOUNTAIN COLLECTION BLANCA 50 ML kwiatowe szyprowe",
+     "price": 111,
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=a253c867-5ed3-48c9-8e2d-a8f5914ed6fb&emission_id=de9f766e-0358-43a9-97eb-0eee2d06b160&type=OFFER&ts=1796207341460&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18854443741%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DZDYxMTk5YTQtYWVmOC00ZjY0LTg2NzYtOGZmMTVhOGQyODdkAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=f3cb1dc90793488f0349b99869260dcc",
+     "match": 82,
+     "flag": true
     }
    ],
    "base": {
@@ -4790,7 +4848,7 @@
       "url": "https://allegro.pl/oferta/18712784960"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -4805,7 +4863,16 @@
    "our_price": 39.9,
    "url": "https://sorvellaperfume.pl/products/vermont-perfumy-unisex-sorvella-mountain-edp-10-ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/asortyment_-_2025-05-12T094052.584.png?v=1747040575&width=200",
-   "offers": []
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Sorvella Mountain Collection Vermont uniseks woda perfumowana, 10 ml",
+     "price": 72.59,
+     "url": "https://allegro.pl/produkt/sorvella-mountain-collection-vermont-10ml-woda-perfumowana-unisex-53816e59-541f-437b-98ae-50dbbd887318?offerId=19070328535",
+     "match": 88,
+     "flag": true
+    }
+   ]
   },
   {
    "id": "charles-perfumy-unisex-sorvella-mountain-edp-10-ml",
@@ -4819,9 +4886,7 @@
      "channel": "allegro",
      "title": "SORVELLA PERFUME Mountain Charles woda perfumowana 10ml",
      "price": 30.99,
-     "seller": "DrogeriaPrymulka",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18707457195",
+     "url": "https://allegro.pl/events/clicks?emission_unit_id=164cf864-7e93-45ee-b11d-af0cda5492ac&emission_id=8b5324e2-bbf2-401d-bd62-85975ab0e2ae&type=OFFER&ts=1796207348260&redirect=https%3A%2F%2Fallegro.pl%2Foferta%2F18979934199%3Fbi_s%3Dads%26bi_m%3Dproductlisting%253Adesktop%253Aquery%26bi_c%3DZDgyNDYxNmEtODM0My00N2QxLWExM2YtNDYyM2Q5ZDY4MTRiAA%26bi_t%3Dape&placement=productlisting:desktop:query&sig=b2391063cefdf4701eb0b7f5d5cdaeef",
      "match": 100,
      "flag": false
     }
@@ -4922,7 +4987,7 @@
       "url": "https://allegro.pl/oferta/18839218909"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 31,
@@ -4941,12 +5006,10 @@
     {
      "channel": "allegro",
      "title": "Unisex Woda Perfumowana Sorvella Saint Elias 10ml - Górska Kolekcja",
-     "price": 24.99,
-     "seller": "ikeastyle",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18161445536",
-     "match": 100,
-     "flag": false
+     "price": 18.99,
+     "url": "https://allegro.pl/produkt/sorvella-mountain-collection-saint-elias-10ml-woda-perfumowana-unisex-e6b8825f-46e8-4732-abb7-2f925d9f9b43?offerId=18161445536",
+     "match": 88,
+     "flag": true
     }
    ],
    "base": {
@@ -4958,10 +5021,19 @@
       "login": "ikeastyle",
       "title": "Unisex Woda Perfumowana Sorvella Saint Elias 10ml - Górska Kolekcja",
       "sold30": "[1-5]",
-      "price": 24.99,
+      "price": 18.99,
       "ship": 10.49,
-      "total": 35.48,
+      "total": 29.48,
       "url": "https://allegro.pl/oferta/18161445536"
+     },
+     {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana miniatura 10ml",
+      "sold30": "0",
+      "price": 26.45,
+      "ship": 10.49,
+      "total": 36.94,
+      "url": "https://allegro.pl/oferta/18707461274"
      },
      {
       "login": "hotfm",
@@ -4973,30 +5045,21 @@
       "url": "https://allegro.pl/oferta/18169182967"
      },
      {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana miniatura 10ml",
-      "sold30": "0",
-      "price": 27.6,
-      "ship": 10.49,
-      "total": 38.09,
-      "url": "https://allegro.pl/oferta/18707461274"
-     },
-     {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Mountain Saint Elias EDP 10ml",
       "sold30": "0",
-      "price": 27.66,
+      "price": 27.3,
       "ship": 10.49,
-      "total": 38.15,
+      "total": 37.79,
       "url": "https://allegro.pl/oferta/18720637640"
      },
      {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Saint Elias EDP 10ml",
       "sold30": "[1-5]",
-      "price": 28.15,
+      "price": 27.42,
       "ship": 10.49,
-      "total": 38.64,
+      "total": 37.91,
       "url": "https://allegro.pl/oferta/18720637360"
      },
      {
@@ -5045,7 +5108,7 @@
       "url": "https://allegro.pl/oferta/18731731660"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 31,
@@ -5096,6 +5159,15 @@
       "url": "https://allegro.pl/oferta/18689428651"
      },
      {
+      "login": "www_tersorte_pl",
+      "title": "MINIATURA SORVELLA Mountain Collection Marcy EDP spray 10ml",
+      "sold30": "0",
+      "price": 32.49,
+      "ship": 10.49,
+      "total": 42.98,
+      "url": "https://allegro.pl/oferta/18866173946"
+     },
+     {
       "login": "wizaz_24",
       "title": "Sorvella Perfume Mountain Marcy Woda perfumowana miniatura 10ml",
       "sold30": "0",
@@ -5103,6 +5175,24 @@
       "ship": 10.49,
       "total": 43.69,
       "url": "https://allegro.pl/oferta/18690501101"
+     },
+     {
+      "login": "Lemur_24",
+      "title": "SORVELLA MOUNTAIN COLLECTION MARCY EDP 10ml SPRAY",
+      "sold30": "0",
+      "price": 33.7,
+      "ship": 9.99,
+      "total": 43.69,
+      "url": "https://allegro.pl/oferta/19179597723"
+     },
+     {
+      "login": "pachnij_pl",
+      "title": "SORVELLA MOUNTAIN COLLECTION MARCY EDP 10ml SPRAY",
+      "sold30": "0",
+      "price": 34.05,
+      "ship": 9.99,
+      "total": 44.04,
+      "url": "https://allegro.pl/oferta/19179600321"
      },
      {
       "login": "AB-Beautypl",
@@ -5132,24 +5222,6 @@
       "url": "https://allegro.pl/oferta/19106608844"
      },
      {
-      "login": "drogeria_medilla",
-      "title": "SORVELLA Mountain Collection Woda perfumowana uniseks Marcy 10 ml",
-      "sold30": "0",
-      "price": 35.49,
-      "ship": 10.49,
-      "total": 45.98,
-      "url": "https://allegro.pl/oferta/18896814412"
-     },
-     {
-      "login": "Outlet_cosmetics",
-      "title": "SORVELLA Mountain Collection Woda perfumowana uniseks Marcy 10 ml",
-      "sold30": "0",
-      "price": 35.49,
-      "ship": 10.49,
-      "total": 45.98,
-      "url": "https://allegro.pl/oferta/18897382690"
-     },
-     {
       "login": "XDrogeria",
       "title": "SORVELLA Mountain Collection Woda perfumowana uniseks Marcy 10 ml",
       "sold30": "0",
@@ -5157,18 +5229,9 @@
       "ship": 10.49,
       "total": 45.98,
       "url": "https://allegro.pl/oferta/18957078568"
-     },
-     {
-      "login": "miejto",
-      "title": "SORVELLA Mountain Collection Woda perfumowana uniseks Marcy 10 ml",
-      "sold30": "0",
-      "price": 35.89,
-      "ship": 10.49,
-      "total": 46.38,
-      "url": "https://allegro.pl/oferta/18897138397"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 31,
@@ -5210,6 +5273,15 @@
       "url": "https://allegro.pl/oferta/19055444869"
      },
      {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Mountain Whitney woda perfumowana miniatura 10ml",
+      "sold30": "0",
+      "price": 26.45,
+      "ship": 10.49,
+      "total": 36.94,
+      "url": "https://allegro.pl/oferta/18707459756"
+     },
+     {
       "login": "hotfm",
       "title": "SORVELLA MOUNTAIN COLLECTION WHITNEY 10ML WODA PERFUMOWANA UNISEX",
       "sold30": "[1-5]",
@@ -5219,30 +5291,21 @@
       "url": "https://allegro.pl/oferta/18689409905"
      },
      {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Mountain Whitney woda perfumowana miniatura 10ml",
-      "sold30": "0",
-      "price": 27.58,
-      "ship": 10.49,
-      "total": 38.07,
-      "url": "https://allegro.pl/oferta/18707459756"
-     },
-     {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Mountain Whitney woda perfumowana miniatura 10ml",
       "sold30": "0",
-      "price": 27.66,
+      "price": 27.3,
       "ship": 10.49,
-      "total": 38.15,
+      "total": 37.79,
       "url": "https://allegro.pl/oferta/18985817927"
      },
      {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Whitney woda perfumowana miniatura 10ml",
       "sold30": "0",
-      "price": 28.15,
+      "price": 27.42,
       "ship": 10.49,
-      "total": 38.64,
+      "total": 37.91,
       "url": "https://allegro.pl/oferta/18986114536"
      },
      {
@@ -5291,7 +5354,7 @@
       "url": "https://allegro.pl/oferta/19024041009"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 31,
@@ -5319,10 +5382,8 @@
     {
      "channel": "allegro",
      "title": "SORVELLA MISS BACCARAT 100 ML MGIEŁKA DO CIAŁA I WŁOSÓW",
-     "price": 24.99,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18578310710",
+     "price": 27,
+     "url": "https://allegro.pl/produkt/sorvella-body-hair-mist-miss-baccarat-100ml-mgielka-do-ciala-i-wlosow-d693f4c5-1ffd-42bd-a1ce-d16abaff966e?offerId=18578310710",
      "match": 100,
      "flag": false
     }
@@ -5336,9 +5397,9 @@
       "login": "hotfm",
       "title": "SORVELLA MISS BACCARAT 100 ML MGIEŁKA DO CIAŁA I WŁOSÓW",
       "sold30": "[1-5]",
-      "price": 24.99,
+      "price": 27,
       "ship": 10.49,
-      "total": 35.48,
+      "total": 37.49,
       "url": "https://allegro.pl/oferta/18578310710"
      },
      {
@@ -5387,15 +5448,6 @@
       "url": "https://allegro.pl/oferta/19010760181"
      },
      {
-      "login": "Bonito-24",
-      "title": "Sorvella Sorvella Body Hair Mist Mgiełka do ciała i włosów Miss 100 ml",
-      "sold30": "0",
-      "price": 46.19,
-      "ship": 10.49,
-      "total": 56.68,
-      "url": "https://allegro.pl/oferta/19133566236"
-     },
-     {
       "login": "MISiKO-Uroda",
       "title": "Sorvella mgiełka do ciała i włosów Miss Baccarat 100ml",
       "sold30": "0",
@@ -5414,6 +5466,15 @@
       "url": "https://allegro.pl/oferta/18457273085"
      },
      {
+      "login": "Bonito-24",
+      "title": "Sorvella Sorvella Body Hair Mist Mgiełka do ciała i włosów Miss 100 ml",
+      "sold30": "0",
+      "price": 47.19,
+      "ship": 10.49,
+      "total": 57.68,
+      "url": "https://allegro.pl/oferta/19133566236"
+     },
+     {
       "login": "XDrogeria",
       "title": "SORVELLA Body & Hair Mist Mgiełka do ciała i włosów Miss Baccarat 100 ml",
       "sold30": "0",
@@ -5423,7 +5484,7 @@
       "url": "https://allegro.pl/oferta/18956854558"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 29,
@@ -5438,13 +5499,22 @@
    "our_price": 34.9,
    "url": "https://sorvellaperfume.pl/products/mountain-discovery-set-5szt",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/sorvella-mountain-collection-discovery-set-packshot-2000x2000.png?v=1788697587&width=200",
-   "offers": [],
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "SORVELLA SIGNATURE DISCOVERY SET PARFUM 3X30ML ZESTAW PERFUM UNISEX",
+     "price": 194.99,
+     "url": "https://allegro.pl/produkt/sorvella-signature-discovery-set-parfum-3x30ml-zestaw-perfum-unisex-3d8e2ae3-ef5e-48fb-bc05-2970660624c6?offerId=19145785525",
+     "match": 94,
+     "flag": false
+    }
+   ],
    "base": {
     "allegro_offer": "18822727745",
     "price": 299.9,
     "monitoring": false,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 299.9,
@@ -5473,9 +5543,7 @@
      "channel": "allegro",
      "title": "SORVELLA PREMIUM TOM 50ML WODA PERFUMOWANA UNISEX",
      "price": 56.9,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/19048359273",
+     "url": "https://allegro.pl/produkt/sorvella-premium-tom-50ml-woda-perfumowana-unisex-perfumy-damskie-meskie-3cd998eb-f339-452c-b463-c1d64bfe8993?offerId=19048359273",
      "match": 100,
      "flag": false
     }
@@ -5513,7 +5581,7 @@
       "url": "https://allegro.pl/oferta/17657531788"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -5528,7 +5596,16 @@
    "our_price": 39.9,
    "url": "https://sorvellaperfume.pl/products/spring-night-premium-zapach-domowy-w-sprayu-200ml",
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/67_52b9792c-b6cd-40c3-bbca-10710fd07baf.png?v=1789674283&width=200",
-   "offers": []
+   "offers": [
+    {
+     "channel": "allegro",
+     "title": "Spray do wnętrz Sorvella Perfume Home Spray SPRING NIGHT 250 ml",
+     "price": 28.3,
+     "url": "https://allegro.pl/produkt/sorvella-perfumowany-odswiezacz-powietrza-spray-spring-night-250ml-937363c5-8a3f-4676-87fa-fa3462b6299e?offerId=18828131291",
+     "match": 88,
+     "flag": true
+    }
+   ]
   },
   {
    "id": "whitney-perfumy-unisex-sorvella-mountains-edp-100-ml-54121813377369",
@@ -5540,12 +5617,10 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Sorvella Mountain Whitney woda perfumowana 100 ml",
-     "price": 135.99,
-     "seller": "Natura_Drogerie",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18907260919",
-     "match": 100,
+     "title": "Sorvella Mountain Collection Whitney Woda perfumowana unisex 100 ml",
+     "price": 26.27,
+     "url": "https://allegro.pl/produkt/sorvella-mountain-collection-whitney-10ml-woda-perfumowana-unisex-22cbc16c-5a41-4d51-9b00-17c240fb8424?offerId=19055444869",
+     "match": 94,
      "flag": false
     }
    ],
@@ -5567,9 +5642,9 @@
       "login": "Super-Pharm",
       "title": "Sorvella Mountain Collection Whitney Woda perfumowana uniseks",
       "sold30": "[1-5]",
-      "price": 150.47,
+      "price": 150.31,
       "ship": 10.49,
-      "total": 160.96,
+      "total": 160.8,
       "url": "https://allegro.pl/oferta/18949914364"
      },
      {
@@ -5612,9 +5687,9 @@
       "login": "somnia24",
       "title": "Woda perfumowana Sorvella Perfume Mountain Whitney 100 ml cytrusowa",
       "sold30": "0",
-      "price": 248.62,
+      "price": 249.4,
       "ship": 6.15,
-      "total": 254.77,
+      "total": 255.55,
       "url": "https://allegro.pl/oferta/19117436227"
      },
      {
@@ -5627,7 +5702,7 @@
       "url": "https://allegro.pl/oferta/18995824076"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 179,
@@ -5644,20 +5719,18 @@
    "image": "https://cdn.shopify.com/s/files/1/0532/1847/6225/files/30_5a1396fa-88b2-4b44-b443-e2bcc60f007b.png?v=1793951149&width=200",
    "offers": [
     {
-     "channel": "rossmann",
-     "title": "Sorvella Whitney woda perfumowana unisex 50 ml",
-     "price": 84.99,
-     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-Whitney-woda-perfumowana-unisex-50-ml,2100047,13279",
+     "channel": "allegro",
+     "title": "Woda perfumowana Sorvella Perfume Mountain Whitney 50 ml",
+     "price": 99.9,
+     "url": "https://allegro.pl/produkt/woda-perfumowana-sorvella-perfume-mountain-whitney-50-ml-2bb15188-9160-44b9-a777-e5f4d3639ba2?offerId=19178731332",
      "match": 100,
      "flag": false
     },
     {
-     "channel": "allegro",
-     "title": "Sorvella Whitney perfumy Mountain Collection 50 ml",
-     "price": 103.55,
-     "seller": "hotfm",
-     "source": "base",
-     "url": "https://allegro.pl/oferta/18946590018",
+     "channel": "rossmann",
+     "title": "Sorvella Whitney woda perfumowana unisex 50 ml",
+     "price": 84.99,
+     "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sorvella-Whitney-woda-perfumowana-unisex-50-ml,2100047,13279",
      "match": 100,
      "flag": false
     }
@@ -5758,7 +5831,7 @@
       "url": "https://allegro.pl/oferta/18954353306"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -5777,7 +5850,7 @@
     {
      "channel": "allegro",
      "title": "Sorvella Saint Elias woda perfumowana unisex 50 ml -",
-     "price": 110.88,
+     "price": 109.89,
      "seller": "DrogeriaCoCoPL",
      "source": "base",
      "url": "https://allegro.pl/oferta/19174608227",
@@ -5794,10 +5867,19 @@
       "login": "DrogeriaCoCoPL",
       "title": "Sorvella Saint Elias woda perfumowana unisex 50 ml -",
       "sold30": "0",
-      "price": 110.88,
+      "price": 109.89,
       "ship": 10.49,
-      "total": 121.37,
+      "total": 120.38,
       "url": "https://allegro.pl/oferta/19174608227"
+     },
+     {
+      "login": "DripStation",
+      "title": "Sorvella Perfume Mountain Saint Elias woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 109.9,
+      "ship": 10.49,
+      "total": 120.39,
+      "url": "https://allegro.pl/oferta/19178719557"
      },
      {
       "login": "TrendyGo",
@@ -5809,13 +5891,31 @@
       "url": "https://allegro.pl/oferta/18291041679"
      },
      {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 112.68,
+      "ship": 10.49,
+      "total": 123.17,
+      "url": "https://allegro.pl/oferta/19048570666"
+     },
+     {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
       "sold30": "0",
-      "price": 115.48,
+      "price": 114.1,
       "ship": 10.49,
-      "total": 125.97,
+      "total": 124.59,
       "url": "https://allegro.pl/oferta/19048570770"
+     },
+     {
+      "login": "TagomagoDrogeria",
+      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 114.96,
+      "ship": 10.49,
+      "total": 125.45,
+      "url": "https://allegro.pl/oferta/19048570254"
      },
      {
       "login": "BellaLuna",
@@ -5836,15 +5936,6 @@
       "url": "https://allegro.pl/oferta/19174597264"
      },
      {
-      "login": "TagomagoDrogeria",
-      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 119.63,
-      "ship": 10.49,
-      "total": 130.12,
-      "url": "https://allegro.pl/oferta/19048570254"
-     },
-     {
       "login": "ToKoMo_pl",
       "title": "Sorvella Perfume Mountain Saint Elias Woda perfumowana spray 50ml",
       "sold30": "0",
@@ -5861,27 +5952,9 @@
       "ship": 9.99,
       "total": 136.47,
       "url": "https://allegro.pl/oferta/19048791237"
-     },
-     {
-      "login": "Teknashop_Ltd_UK",
-      "title": "Sorvella Perfume Mountain Saint Elias woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 127.69,
-      "ship": 55,
-      "total": 182.69,
-      "url": "https://allegro.pl/oferta/19035932678"
-     },
-     {
-      "login": "Lemur_24",
-      "title": "SORVELLA MOUNTAIN COLLECTION SAINT ELIAS EDP 50ml SPRAY",
-      "sold30": "0",
-      "price": 127.78,
-      "ship": 9.99,
-      "total": 137.77,
-      "url": "https://allegro.pl/oferta/19048793644"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 179,
@@ -5908,7 +5981,7 @@
     {
      "channel": "allegro",
      "title": "Sorvella Saint Elias woda perfumowana unisex 50 ml -",
-     "price": 110.88,
+     "price": 109.89,
      "seller": "DrogeriaCoCoPL",
      "source": "base",
      "url": "https://allegro.pl/oferta/19174608227",
@@ -5925,10 +5998,19 @@
       "login": "DrogeriaCoCoPL",
       "title": "Sorvella Saint Elias woda perfumowana unisex 50 ml -",
       "sold30": "0",
-      "price": 110.88,
+      "price": 109.89,
       "ship": 10.49,
-      "total": 121.37,
+      "total": 120.38,
       "url": "https://allegro.pl/oferta/19174608227"
+     },
+     {
+      "login": "DripStation",
+      "title": "Sorvella Perfume Mountain Saint Elias woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 109.9,
+      "ship": 10.49,
+      "total": 120.39,
+      "url": "https://allegro.pl/oferta/19178719557"
      },
      {
       "login": "TrendyGo",
@@ -5940,13 +6022,31 @@
       "url": "https://allegro.pl/oferta/18291041679"
      },
      {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 112.68,
+      "ship": 10.49,
+      "total": 123.17,
+      "url": "https://allegro.pl/oferta/19048570666"
+     },
+     {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
       "sold30": "0",
-      "price": 115.48,
+      "price": 114.1,
       "ship": 10.49,
-      "total": 125.97,
+      "total": 124.59,
       "url": "https://allegro.pl/oferta/19048570770"
+     },
+     {
+      "login": "TagomagoDrogeria",
+      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 114.96,
+      "ship": 10.49,
+      "total": 125.45,
+      "url": "https://allegro.pl/oferta/19048570254"
      },
      {
       "login": "BellaLuna",
@@ -5967,15 +6067,6 @@
       "url": "https://allegro.pl/oferta/19174597264"
      },
      {
-      "login": "TagomagoDrogeria",
-      "title": "SORVELLA PERFUME Mountain Saint Elias woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 119.63,
-      "ship": 10.49,
-      "total": 130.12,
-      "url": "https://allegro.pl/oferta/19048570254"
-     },
-     {
       "login": "ToKoMo_pl",
       "title": "Sorvella Perfume Mountain Saint Elias Woda perfumowana spray 50ml",
       "sold30": "0",
@@ -5992,27 +6083,9 @@
       "ship": 9.99,
       "total": 136.47,
       "url": "https://allegro.pl/oferta/19048791237"
-     },
-     {
-      "login": "Teknashop_Ltd_UK",
-      "title": "Sorvella Perfume Mountain Saint Elias woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 127.69,
-      "ship": 55,
-      "total": 182.69,
-      "url": "https://allegro.pl/oferta/19035932678"
-     },
-     {
-      "login": "Lemur_24",
-      "title": "SORVELLA MOUNTAIN COLLECTION SAINT ELIAS EDP 50ml SPRAY",
-      "sold30": "0",
-      "price": 127.78,
-      "ship": 9.99,
-      "total": 137.77,
-      "url": "https://allegro.pl/oferta/19048793644"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -6099,7 +6172,7 @@
       "url": "https://allegro.pl/oferta/18995824109"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 179,
@@ -6141,21 +6214,30 @@
       "url": "https://allegro.pl/oferta/18169227166"
      },
      {
+      "login": "DrogeriaPrymulka",
+      "title": "SORVELLA PERFUME Mountain Charles woda perfumowana spray 50ml",
+      "sold30": "0",
+      "price": 112.68,
+      "ship": 10.49,
+      "total": 123.17,
+      "url": "https://allegro.pl/oferta/18707462635"
+     },
+     {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Mountain Charles EDP 50ml",
       "sold30": "[1-5]",
-      "price": 115.48,
+      "price": 114.1,
       "ship": 10.49,
-      "total": 125.97,
+      "total": 124.59,
       "url": "https://allegro.pl/oferta/18729449922"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Mountain Charles EDP 50ml",
       "sold30": "[1-5]",
-      "price": 117.07,
+      "price": 114.96,
       "ship": 10.49,
-      "total": 127.56,
+      "total": 125.45,
       "url": "https://allegro.pl/oferta/18729449986"
      },
      {
@@ -6175,15 +6257,6 @@
       "ship": 9.99,
       "total": 136.47,
       "url": "https://allegro.pl/oferta/18731731407"
-     },
-     {
-      "login": "DrogeriaPrymulka",
-      "title": "SORVELLA PERFUME Mountain Charles woda perfumowana spray 50ml",
-      "sold30": "0",
-      "price": 126.77,
-      "ship": 10.49,
-      "total": 137.26,
-      "url": "https://allegro.pl/oferta/18707462635"
      },
      {
       "login": "Teknashop_Ltd_UK",
@@ -6222,7 +6295,7 @@
       "url": "https://allegro.pl/oferta/18687681211"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 111,
@@ -6329,9 +6402,9 @@
       "login": "Super-Pharm",
       "title": "Sorvella Bonita Mgiełka do ciała i włosów",
       "sold30": "0",
-      "price": 40.93,
+      "price": 40.91,
       "ship": 10.49,
-      "total": 51.42,
+      "total": 51.4,
       "url": "https://allegro.pl/oferta/18949872119"
      },
      {
@@ -6353,7 +6426,7 @@
       "url": "https://allegro.pl/oferta/18469306305"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39,
@@ -6484,7 +6557,7 @@
       "url": "https://allegro.pl/oferta/18469302482"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39,
@@ -6514,7 +6587,7 @@
     "price": 199,
     "monitoring": false,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 199,
@@ -6637,7 +6710,7 @@
       "url": "https://allegro.pl/oferta/18801202918"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -6663,11 +6736,11 @@
     },
     {
      "channel": "allegro",
-     "title": "SORVELLA PERFUMY Bergamot & Musk 100 ML",
+     "title": "Sorvella Bergamot & Musk Signature Collection Perfumy Damskie 100ml",
      "price": 151.68,
-     "seller": "jakubshopping",
+     "seller": "hotfm",
      "source": "base",
-     "url": "https://allegro.pl/oferta/18581919824",
+     "url": "https://allegro.pl/oferta/19066025411",
      "match": 100,
      "flag": false
     }
@@ -6678,21 +6751,12 @@
     "monitoring": true,
     "sellers": [
      {
-      "login": "jakubshopping",
-      "title": "SORVELLA PERFUMY Bergamot & Musk 100 ML",
-      "sold30": "0",
+      "login": "hotfm",
+      "title": "Sorvella Bergamot & Musk Signature Collection Perfumy Damskie 100ml",
+      "sold30": "[1-5]",
       "price": 151.68,
       "ship": 10.49,
       "total": 162.17,
-      "url": "https://allegro.pl/oferta/18581919824"
-     },
-     {
-      "login": "hotfm",
-      "title": "Sorvella Bergamot & Musk Signature Collection Perfumy Damskie 100ml",
-      "sold30": "0",
-      "price": 169.9,
-      "ship": 10.49,
-      "total": 180.39,
       "url": "https://allegro.pl/oferta/19066025411"
      },
      {
@@ -6766,9 +6830,18 @@
       "ship": 27,
       "total": 353.92,
       "url": "https://allegro.pl/oferta/19070284345"
+     },
+     {
+      "login": "Grassoise",
+      "title": "Sorvella, Signature Bergamot & Musk, Parfum, Unisex, 100 ml",
+      "sold30": "0",
+      "price": 360,
+      "ship": 20,
+      "total": 380,
+      "url": "https://allegro.pl/oferta/19138936145"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 199,
@@ -6822,28 +6895,28 @@
       "login": "DrogeriaPrymulka",
       "title": "SORVELLA PERFUME Signature Bergamot & Musk woda perfumowana spray 30ml",
       "sold30": "0",
-      "price": 75.53,
+      "price": 72.87,
       "ship": 10.49,
-      "total": 86.02,
+      "total": 83.36,
       "url": "https://allegro.pl/oferta/18707462287"
-     },
-     {
-      "login": "TagomagoDrogeria",
-      "title": "SORVELLA PERFUME Signature Bergamot & Musk woda perfumowana spray 30ml",
-      "sold30": "0",
-      "price": 75.84,
-      "ship": 10.49,
-      "total": 86.33,
-      "url": "https://allegro.pl/oferta/19048612528"
      },
      {
       "login": "Perfumeria-pl",
       "title": "SORVELLA PERFUME Signature Bergamot & Musk woda perfumowana spray 30ml",
       "sold30": "0",
-      "price": 76.12,
+      "price": 73.84,
       "ship": 10.49,
-      "total": 86.61,
+      "total": 84.33,
       "url": "https://allegro.pl/oferta/19048619536"
+     },
+     {
+      "login": "TagomagoDrogeria",
+      "title": "SORVELLA PERFUME Signature Bergamot & Musk woda perfumowana spray 30ml",
+      "sold30": "0",
+      "price": 74.92,
+      "ship": 10.49,
+      "total": 85.41,
+      "url": "https://allegro.pl/oferta/19048612528"
      },
      {
       "login": "BellaLuna",
@@ -6891,7 +6964,7 @@
       "url": "https://allegro.pl/oferta/18728768231"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -6926,7 +6999,7 @@
      {
       "login": "hotfm",
       "title": "Sorvella V608 50 ml Perfumy Premium",
-      "sold30": "[6-10]",
+      "sold30": "[11-20]",
       "price": 56.99,
       "ship": 10.49,
       "total": 67.48,
@@ -6978,7 +7051,7 @@
       "url": "https://allegro.pl/oferta/14318819850"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -7013,7 +7086,7 @@
      {
       "login": "hotfm",
       "title": "Sorvella V 614 Perfumy 50 ml",
-      "sold30": "[6-10]",
+      "sold30": "[1-5]",
       "price": 52.25,
       "ship": 10.49,
       "total": 62.74,
@@ -7074,7 +7147,7 @@
       "url": "https://allegro.pl/oferta/14339596059"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -7125,7 +7198,7 @@
       "url": "https://allegro.pl/oferta/14569958943"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -7214,9 +7287,9 @@
       "login": "Super-Pharm",
       "title": "Sorvella Signature Neroli & Citron Perfumy uniseks",
       "sold30": "0",
-      "price": 177.19,
+      "price": 177.27,
       "ship": 10.49,
-      "total": 187.68,
+      "total": 187.76,
       "url": "https://allegro.pl/oferta/18932628387"
      },
      {
@@ -7265,7 +7338,7 @@
       "url": "https://allegro.pl/oferta/14318819479"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 199,
@@ -7388,7 +7461,7 @@
       "url": "https://allegro.pl/oferta/19054833652"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -7441,7 +7514,7 @@
      {
       "login": "ikeastyle",
       "title": "SORVELLA S-708 50ml Perfumy Męskie Drzewne Woda Perfumowana",
-      "sold30": "[1-5]",
+      "sold30": "0",
       "price": 59.99,
       "ship": 10.49,
       "total": 70.48,
@@ -7493,7 +7566,7 @@
       "url": "https://allegro.pl/oferta/14318819624"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -7555,7 +7628,7 @@
      {
       "login": "TrendyGo",
       "title": "Sorvella perfumy Amber & Saffron 100 ml Signature Collection",
-      "sold30": "[1-5]",
+      "sold30": "[6-10]",
       "price": 164.99,
       "ship": 10.49,
       "total": 175.48,
@@ -7628,9 +7701,9 @@
       "login": "somnia24",
       "title": "Sorvella perfumy Amber & Saffron 100 ml Signature Collection",
       "sold30": "0",
-      "price": 318.75,
+      "price": 319.75,
       "ship": 6.15,
-      "total": 324.9,
+      "total": 325.9,
       "url": "https://allegro.pl/oferta/19117438378"
      },
      {
@@ -7643,7 +7716,7 @@
       "url": "https://allegro.pl/oferta/18995824342"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 249.9,
@@ -7661,11 +7734,11 @@
    "offers": [
     {
      "channel": "allegro",
-     "title": "Sorvella Signature Amber & Saffron Woda perfumowana dla kobiet, 30 ml",
-     "price": 111.33,
-     "seller": "Super-Pharm",
+     "title": "SORVELLA SIGNATURE GOLDEN NOTES PERFUMY UNISEKS",
+     "price": 87.89,
+     "seller": "alleloombard1259",
      "source": "base",
-     "url": "https://allegro.pl/oferta/19017860983",
+     "url": "https://allegro.pl/oferta/19001699388",
      "match": 100,
      "flag": false
     }
@@ -7675,6 +7748,15 @@
     "price": 95,
     "monitoring": true,
     "sellers": [
+     {
+      "login": "alleloombard1259",
+      "title": "SORVELLA SIGNATURE GOLDEN NOTES PERFUMY UNISEKS",
+      "sold30": "0",
+      "price": 87.89,
+      "ship": 10.49,
+      "total": 98.38,
+      "url": "https://allegro.pl/oferta/19001699388"
+     },
      {
       "login": "Super-Pharm",
       "title": "Sorvella Signature Amber & Saffron Woda perfumowana dla kobiet, 30 ml",
@@ -7694,7 +7776,7 @@
       "url": "https://allegro.pl/oferta/18921311944"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -7760,7 +7842,7 @@
     "price": 199,
     "monitoring": false,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 199,
@@ -7865,7 +7947,7 @@
       "url": "https://allegro.pl/oferta/18995824614"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -7996,7 +8078,7 @@
       "url": "https://allegro.pl/oferta/19112927409"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 199,
@@ -8059,28 +8141,28 @@
       "login": "DrogeriaPrymulka",
       "title": "SORVELLA PERFUME Signature Cashmere & Pepper woda perfumowana spray 30ml",
       "sold30": "0",
-      "price": 75.8,
+      "price": 72.87,
       "ship": 10.49,
-      "total": 86.29,
+      "total": 83.36,
       "url": "https://allegro.pl/oferta/18707457723"
+     },
+     {
+      "login": "Perfumeria-pl",
+      "title": "SORVELLA PERFUME Signature Cashmere & Pepper EDP 30ml",
+      "sold30": "[1-5]",
+      "price": 73.84,
+      "ship": 10.49,
+      "total": 84.33,
+      "url": "https://allegro.pl/oferta/18729576907"
      },
      {
       "login": "TagomagoDrogeria",
       "title": "SORVELLA PERFUME Signature Cashmere & Pepper EDP 30ml",
       "sold30": "0",
-      "price": 75.84,
+      "price": 74.92,
       "ship": 10.49,
-      "total": 86.33,
+      "total": 85.41,
       "url": "https://allegro.pl/oferta/18729576849"
-     },
-     {
-      "login": "Perfumeria-pl",
-      "title": "SORVELLA PERFUME Signature Cashmere & Pepper EDP 30ml",
-      "sold30": "0",
-      "price": 76.12,
-      "ship": 10.49,
-      "total": 86.61,
-      "url": "https://allegro.pl/oferta/18729576907"
      },
      {
       "login": "ToKoMo_pl",
@@ -8092,6 +8174,15 @@
       "url": "https://allegro.pl/oferta/18727803749"
      },
      {
+      "login": "Lemur_24",
+      "title": "SORVELLA SIGNATURE CASHMERE PEPPER EDP 30ml SPRAY",
+      "sold30": "0",
+      "price": 79.68,
+      "ship": 9.99,
+      "total": 89.67,
+      "url": "https://allegro.pl/oferta/18728768327"
+     },
+     {
       "login": "Allegro",
       "title": "Sorvella Signature Cashmere & Pepper woda perfumowana unisex 30 ml",
       "sold30": "0",
@@ -8099,15 +8190,6 @@
       "ship": 10.49,
       "total": 90.85,
       "url": "https://allegro.pl/oferta/18945861018"
-     },
-     {
-      "login": "Lemur_24",
-      "title": "SORVELLA SIGNATURE CASHMERE PEPPER EDP 30ml SPRAY",
-      "sold30": "0",
-      "price": 80.51,
-      "ship": 9.99,
-      "total": 90.5,
-      "url": "https://allegro.pl/oferta/18728768327"
      },
      {
       "login": "pachnij_pl",
@@ -8119,7 +8201,7 @@
       "url": "https://allegro.pl/oferta/18731731869"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -8207,7 +8289,7 @@
       "url": "https://allegro.pl/oferta/18399855718"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39,
@@ -8338,7 +8420,7 @@
       "url": "https://allegro.pl/oferta/18724426236"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 39,
@@ -8443,7 +8525,7 @@
     "price": 95,
     "monitoring": false,
     "sellers": [],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -8531,14 +8613,14 @@
      {
       "login": "DrogeriaNatalia",
       "title": "SORVELLA BCR - Woda Toaletowa dla Kobiet, 50 ml",
-      "sold30": "[1-5]",
+      "sold30": "0",
       "price": 99,
       "ship": 10.49,
       "total": 109.49,
       "url": "https://allegro.pl/oferta/12076362261"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 95,
@@ -8633,7 +8715,7 @@
       "url": "https://allegro.pl/oferta/19106207621"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -8693,7 +8775,7 @@
       "url": "https://allegro.pl/oferta/18426019731"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -8752,7 +8834,7 @@
       "url": "https://allegro.pl/oferta/18524229223"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -8859,9 +8941,9 @@
       "login": "Super-Pharm",
       "title": "Sorvella Premium MLC2 Woda perfumowana dla kobiet",
       "sold30": "0",
-      "price": 115.54,
+      "price": 115.57,
       "ship": 10.49,
-      "total": 126.03,
+      "total": 126.06,
       "url": "https://allegro.pl/oferta/19018481421"
      },
      {
@@ -8883,7 +8965,7 @@
       "url": "https://allegro.pl/oferta/18972607722"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -8952,7 +9034,7 @@
       "url": "https://allegro.pl/oferta/19105464658"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -9075,7 +9157,7 @@
       "url": "https://allegro.pl/oferta/19112927822"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 59,
@@ -9147,22 +9229,22 @@
       "login": "perfumeria-pol",
       "title": "SORVELLA PERFUME V-242 WODA PERFUMOWANA 50ML DLA KOBIET",
       "sold30": "0",
-      "price": 124,
+      "price": 152,
       "ship": 10.49,
-      "total": 134.49,
+      "total": 162.49,
       "url": "https://allegro.pl/oferta/19141820575"
      },
      {
       "login": "facelook",
       "title": "SORVELLA PERFUME V-242 WODA PERFUMOWANA 50ML DLA KOBIET",
       "sold30": "0",
-      "price": 124,
+      "price": 152,
       "ship": 10.49,
-      "total": 134.49,
+      "total": 162.49,
       "url": "https://allegro.pl/oferta/19142248035"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -9204,6 +9286,15 @@
       "url": "https://allegro.pl/oferta/18524202234"
      },
      {
+      "login": "indizio-perfumy",
+      "title": "Sorvella S-146 50ml Woda Perfumowa Dla Mężczyzn Perfumy Męskie",
+      "sold30": "0",
+      "price": 69,
+      "ship": 10.49,
+      "total": 79.49,
+      "url": "https://allegro.pl/oferta/19088275911"
+     },
+     {
       "login": "krzysiekrzab",
       "title": "SORVELLA S-146 - Woda Perfumowana dla Mężczyzn, 50 ml",
       "sold30": "[1-5]",
@@ -9220,18 +9311,9 @@
       "ship": 10.49,
       "total": 84.49,
       "url": "https://allegro.pl/oferta/19059082182"
-     },
-     {
-      "login": "indizio-perfumy",
-      "title": "Sorvella S-146 50ml Woda Perfumowa Dla Mężczyzn Perfumy Męskie",
-      "sold30": "0",
-      "price": 74.99,
-      "ship": 10.49,
-      "total": 85.48,
-      "url": "https://allegro.pl/oferta/19088275911"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -9362,7 +9444,7 @@
       "url": "https://allegro.pl/oferta/16247398416"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -9430,6 +9512,15 @@
       "url": "https://allegro.pl/oferta/18724414052"
      },
      {
+      "login": "pachnidelko-pl",
+      "title": "Sorvella V251 For Women EDP 50ml",
+      "sold30": "0",
+      "price": 83.49,
+      "ship": 10.49,
+      "total": 93.98,
+      "url": "https://allegro.pl/oferta/19135466801"
+     },
+     {
       "login": "ToKoMo_pl",
       "title": "Sorvella Perfume V251 For Women Woda perfumowana spray 50ml",
       "sold30": "[1-5]",
@@ -9482,18 +9573,9 @@
       "ship": 10.49,
       "total": 96.51,
       "url": "https://allegro.pl/oferta/19112552885"
-     },
-     {
-      "login": "qltura_4_U",
-      "title": "SORVELLA EDP 50ML FOR WOMEN V-251+",
-      "sold30": "0",
-      "price": 86.03,
-      "ship": 10.49,
-      "total": 96.52,
-      "url": "https://allegro.pl/oferta/19137535451"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
@@ -9610,13 +9692,13 @@
       "login": "Trade_Horizon",
       "title": "damska woda perfumowana Sorvella V227 Fruity, 50 ml",
       "sold30": "0",
-      "price": 111.24,
+      "price": 111.02,
       "ship": 27,
-      "total": 138.24,
+      "total": 138.02,
       "url": "https://allegro.pl/oferta/19070281988"
      }
     ],
-    "as_of": "2026-12-01T16:06:47+00:00"
+    "as_of": "2026-12-02T10:23:51+00:00"
    },
    "own_allegro": {
     "price": 79,
