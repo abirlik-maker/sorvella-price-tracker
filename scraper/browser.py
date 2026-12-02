@@ -190,9 +190,10 @@ class CatalogChannel(BrowserChannel):
     """Shops with a modest number of Sorvella products (Hebe, Rossmann): read the whole
     'sorvella' result list once, then match our products against it locally."""
 
-    def __init__(self, id, name, url, page_url=None, max_pages=10):
+    def __init__(self, id, name, url, page_url=None, max_pages=10, page_size=None):
         super().__init__(id, name, url)
         self.page_url, self.max_pages, self._items = page_url, max_pages, None
+        self.page_size = page_size      # for page addresses that count products ({offset}) instead of pages
 
     def search(self, product):
         if self._items is None:
@@ -210,7 +211,7 @@ class CatalogChannel(BrowserChannel):
         pages = 0
         if self.page_url:                                  # numbered pages
             for n in range(1, self.max_pages + 1):
-                new = [i for i in self._open(self.page_url.format(page=n, q=q), settle=True) if i["url"] not in found]
+                new = [i for i in self._open(self.page_url.format(page=n, q=q, offset=(n - 1) * (self.page_size or 0)), settle=True) if i["url"] not in found]
                 for i in new:
                     found[i["url"]] = i
                 if not new:
@@ -280,8 +281,9 @@ def browser_channels():
     ALLEGRO_SCRAPE=1 turns the old Allegro browser search back on."""
     chans = [
         CatalogChannel("ceneo", "Ceneo", "https://www.ceneo.pl/;szukaj-{q}"),
-        # sz=200: ask for all results on one page (Hebe started showing only the first page)
-        CatalogChannel("hebe", "Hebe", "https://www.hebe.pl/search?q={q}&lang=pl_PL&sz=200"),
+        # Hebe shows 21 products per page; page 2 is &offset=21, page 3 &offset=42 ...
+        CatalogChannel("hebe", "Hebe", "https://www.hebe.pl/search?q={q}&lang=pl_PL",
+                       page_url="https://www.hebe.pl/search?q={q}&lang=pl_PL&offset={offset}", page_size=21),
         CatalogChannel("rossmann", "Rossmann", "https://www.rossmann.pl/szukaj?Search={q}",
                        page_url="https://www.rossmann.pl/szukaj?Page={page}&Search={q}"),
     ]
